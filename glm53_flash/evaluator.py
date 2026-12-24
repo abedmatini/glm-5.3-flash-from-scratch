@@ -2,10 +2,11 @@
 from __future__ import annotations
 
 import ast
+import string
 from dataclasses import asdict, dataclass
 from typing import Any
 
-from .tasks import CodingTask
+from .tasks import CodingTask, EnglishTask
 
 DENIED = (
     ast.AsyncFunctionDef, ast.ClassDef, ast.Import, ast.ImportFrom, ast.With,
@@ -89,3 +90,68 @@ def completion_is_parseable(task: CodingTask, completion: str) -> bool:
         return bool(completion.endswith("\n"))
     except (SyntaxError, ValueError):
         return False
+
+
+def normalize_english_answer(text: str) -> str:
+    """Return the first-line English answer, lowercased and stripped.
+
+    Leading/trailing whitespace and punctuation are removed. Internal spaces
+    stay in place, so a repeated answer such as ``"mat mat"`` does not collapse
+    to ``"mat"``.
+    """
+    first_line = text.replace("\r\n", "\n").replace("\r", "\n").split("\n", 1)[0]
+    return first_line.strip().lower().strip(string.punctuation).strip()
+
+
+def evaluate_english_completion(task: EnglishTask, completion: str) -> Evaluation:
+    """Exact-match an English completion after first-line normalization.
+
+    ``passed`` is the exact-match flag. ``pass_fraction`` is 1.0 on a match and
+    0.0 otherwise. Validity follows the existing status convention: an empty
+    normalized answer is ``invalid``; a non-empty answer is valid even when it
+    fails to match.
+    """
+    normalized = normalize_english_answer(completion)
+    expected = {normalize_english_answer(answer) for answer in task.expected_answers}
+    if not normalized:
+        return Evaluation("invalid", False, 0, 1, 0.0, "empty answer")
+    matched = normalized in expected
+    return Evaluation(
+        "passed" if matched else "failed",
+        matched,
+        int(matched),
+        1,
+        1.0 if matched else 0.0,
+    )
+
+
+def evaluate_completion(task: CodingTask | EnglishTask, completion: str) -> Evaluation:
+    """Score a completion for either a Python coding task or an English task."""
+    if isinstance(task, EnglishTask):
+        return evaluate_english_completion(task, completion)
+    if isinstance(task, CodingTask):
+        return evaluate_source(task, task.prompt + completion)
+    raise TypeError(f"unsupported task type: {type(task).__name__}")
+
+
+def reward_from_evaluation(
+    evaluation: Evaluation | dict[str, Any],
+    *,
+    mode: str = "case-fraction",
+    invalid_penalty: float = -0.1,
+    exact_bonus: float = 0.0,
+) -> float:
+    """Map an Evaluation or its dict form onto the existing RL reward scale."""
+    payload = evaluation.to_dict() if isinstance(evaluation, Evaluation) else evaluation
+    passed = bool(payload["passed"])
+    status = str(payload["status"])
+    pass_fraction = float(payload["pass_fraction"])
+    if mode == "binary":
+        if passed:
+            return 1.0
+        return invalid_penalty if status == "invalid" else 0.0
+    if mode != "case-fraction":
+        raise ValueError(f"unknown reward mode: {mode}")
+    penalty = invalid_penalty if status == "invalid" else 0.0
+    bonus = exact_bonus if passed else 0.0
+    return pass_fraction + bonus + penalty
