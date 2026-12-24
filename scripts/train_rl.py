@@ -52,6 +52,8 @@ def reward_for(
             mode=mode,
             invalid_penalty=invalid_penalty,
             exact_bonus=exact_bonus,
+            prediction=completion,
+            expected_answers=task.expected_answers if isinstance(task, EnglishTask) else None,
         )
         return reward, evaluation.to_dict()
     evaluation = evaluate_source(task, task.prompt + completion).to_dict()
@@ -100,7 +102,7 @@ def main() -> int:
     parser.add_argument("--temperature", type=float, default=0.8)
     parser.add_argument("--learning-rate", type=float, default=2e-5)
     parser.add_argument("--train-scope", choices=("all", "last-block", "last-block-head"), default="all")
-    parser.add_argument("--reward-mode", choices=("case-fraction", "binary"), default="case-fraction")
+    parser.add_argument("--reward-mode", choices=("case-fraction", "binary", "shaped"), default="case-fraction")
     parser.add_argument("--invalid-penalty", type=float, default=-0.1)
     parser.add_argument("--exact-bonus", type=float, default=0.0)
     parser.add_argument("--families", default="")
@@ -113,6 +115,8 @@ def main() -> int:
         raise FileExistsError(args.output)
     if args.group_size < 2:
         raise ValueError("RLOO requires group size at least two")
+    if args.reward_mode == "shaped" and args.domain != "english":
+        raise ValueError("shaped reward mode requires --domain english")
     checkpoints = {int(value) for value in args.checkpoints.split(",") if value}
     if max(checkpoints) != args.groups:
         raise ValueError("final checkpoint must equal groups")

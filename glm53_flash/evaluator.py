@@ -4,6 +4,7 @@ from __future__ import annotations
 import ast
 import string
 from dataclasses import asdict, dataclass
+from difflib import SequenceMatcher
 from typing import Any
 
 from .tasks import CodingTask, EnglishTask
@@ -134,12 +135,50 @@ def evaluate_completion(task: CodingTask | EnglishTask, completion: str) -> Eval
     raise TypeError(f"unsupported task type: {type(task).__name__}")
 
 
+def _single_alphabetic_word(text: str) -> bool:
+    return bool(text) and text.isalpha()
+
+
+def _plural_shape_bonus(pred: str, expected: str) -> float:
+    if pred.endswith("s") and expected.endswith("s"):
+        pred_stem = pred[:-1]
+        expected_stem = expected[:-1]
+        if pred_stem and expected_stem and (
+            pred_stem.startswith(expected_stem) or expected_stem.startswith(pred_stem)
+        ):
+            return 0.10
+    if len(pred) >= 2 and len(expected) >= 2 and pred[:2] == expected[:2]:
+        return 0.05
+    return 0.0
+
+
+def shaped_english_score(completion: str, expected_answers: tuple[str, ...]) -> float:
+    """Partial-credit English score. Exact match stays 1.0; wrong answers cap at 0.85."""
+    pred = normalize_english_answer(completion)
+    expected_norm = tuple(normalize_english_answer(answer) for answer in expected_answers)
+    if pred and pred in expected_norm:
+        return 1.0
+    if not pred:
+        return 0.0
+    best = 0.0
+    for expected in expected_norm:
+        if not expected:
+            continue
+        base = 0.10 if _single_alphabetic_word(pred) else 0.05
+        ratio = SequenceMatcher(None, pred, expected).ratio()
+        score = min(0.85, base + 0.65 * ratio + _plural_shape_bonus(pred, expected))
+        best = max(best, score)
+    return best
+
+
 def reward_from_evaluation(
     evaluation: Evaluation | dict[str, Any],
     *,
     mode: str = "case-fraction",
     invalid_penalty: float = -0.1,
     exact_bonus: float = 0.0,
+    prediction: str | None = None,
+    expected_answers: tuple[str, ...] | None = None,
 ) -> float:
     """Map an Evaluation or its dict form onto the existing RL reward scale."""
     payload = evaluation.to_dict() if isinstance(evaluation, Evaluation) else evaluation
@@ -150,6 +189,10 @@ def reward_from_evaluation(
         if passed:
             return 1.0
         return invalid_penalty if status == "invalid" else 0.0
+    if mode == "shaped":
+        if prediction is None or expected_answers is None:
+            raise ValueError("shaped reward requires prediction and expected_answers")
+        return shaped_english_score(prediction, expected_answers)
     if mode != "case-fraction":
         raise ValueError(f"unknown reward mode: {mode}")
     penalty = invalid_penalty if status == "invalid" else 0.0

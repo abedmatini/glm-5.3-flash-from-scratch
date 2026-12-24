@@ -146,22 +146,33 @@ ENGLISH_FAMILIES = (
     ),
     EnglishFamily(
         "plurals",
-        pretrain_items=(
-            ("cat", "cats"), ("dog", "dogs"), ("book", "books"), ("car", "cars"),
-            ("tree", "trees"), ("house", "houses"), ("bird", "birds"), ("ball", "balls"),
-            ("cup", "cups"), ("chair", "chairs"), ("table", "tables"), ("apple", "apples"),
-            ("lamp", "lamps"), ("spoon", "spoons"), ("clock", "clocks"), ("desk", "desks"),
-        ),
-        dev_items=(("door", "doors"), ("window", "windows"), ("shoe", "shoes"), ("hat", "hats")),
-        final_items=(("fork", "forks"), ("plate", "plates"), ("cloud", "clouds"), ("island", "islands")),
-        rl_items=(
-            ("pen", "pens"), ("star", "stars"), ("flower", "flowers"), ("river", "rivers"),
-            ("street", "streets"), ("garden", "gardens"), ("bottle", "bottles"), ("ticket", "tickets"),
-        ),
-        confirm_items=(
-            ("cookie", "cookies"), ("picture", "pictures"), ("school", "schools"), ("friend", "friends"),
-            ("letter", "letters"), ("button", "buttons"), ("candle", "candles"), ("pillow", "pillows"),
-        ),
+        # Regular +s only: plural is always cue + "s". Banks are disjoint.
+        pretrain_items=tuple((word, word + "s") for word in (
+            "cat", "dog", "book", "car", "tree", "bird", "ball", "cup", "chair", "table",
+            "apple", "lamp", "spoon", "clock", "desk", "bed", "bag", "map", "card", "coat",
+            "sock", "shirt", "boat", "train", "plane", "road", "park", "hill", "farm", "lake",
+            "girl", "boy", "king", "queen", "prince", "sister", "brother", "uncle", "aunt", "cousin",
+            "doctor", "teacher", "student", "worker", "farmer", "driver", "pilot", "sailor", "soldier", "artist",
+            "singer", "dancer", "writer", "baker", "room", "wall", "floor", "stair", "hall", "shop",
+            "store", "bank", "hotel", "tower", "bridge", "tunnel", "market", "village", "forest", "mountain",
+            "valley", "field", "stone", "rock", "stick", "rope", "chain", "wheel", "engine", "motor",
+            "cable", "pipe", "tube", "brick", "block", "phone", "screen", "camera", "speaker", "printer",
+            "keyboard", "computer", "laptop", "tablet", "pencil", "paper", "notebook", "folder", "envelope", "stamp",
+            "page", "cover", "title", "word", "name", "number", "color", "sound", "song", "movie",
+            "game", "toy", "doll", "kite", "drum", "horn", "bell", "ring", "crown", "sword",
+            "shield", "arrow", "flag", "banner", "medal", "coin", "bill", "gift", "moon", "sun",
+            "wind", "storm", "wave", "tide", "coast", "shore", "port", "ship", "sail", "mast",
+            "deck", "cabin", "horse", "cow",
+        )),
+        dev_items=tuple((word, word + "s") for word in ("door", "window", "shoe", "hat")),
+        final_items=tuple((word, word + "s") for word in ("fork", "plate", "cloud", "island")),
+        rl_items=tuple((word, word + "s") for word in (
+            "pen", "star", "flower", "river", "street", "garden", "bottle", "ticket",
+            "hammer", "jacket", "kettle", "ladder", "mirror", "needle", "orange", "pocket",
+        )),
+        confirm_items=tuple((word, word + "s") for word in (
+            "cookie", "picture", "school", "friend", "letter", "button", "candle", "pillow",
+        )),
     ),
     EnglishFamily(
         "completion",
