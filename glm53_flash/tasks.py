@@ -79,3 +79,201 @@ def pretraining_text(index: int, *, seed: int = 42) -> str:
     family = FAMILIES[rng.randrange(len(FAMILIES))]
     task = make_task(family, split="pretrain", index=index, seed=seed)
     return task.reference_source
+
+
+# English items are partitioned into disjoint banks. Pre-training samples only
+# pretrain_items. The frozen splits dev/final/rl/confirm each own a separate
+# cue list, so confirmation prompts never appear in pre-training, RL, or the
+# other held-out splits. Each cue has one unambiguous lowercase answer.
+ENGLISH_SPLIT_BANKS = {
+    "dev": "dev_items",
+    "final": "final_items",
+    "rl": "rl_items",
+    "confirm": "confirm_items",
+}
+
+
+@dataclass(frozen=True)
+class EnglishFamily:
+    name: str
+    pretrain_items: tuple[tuple[str, str], ...]
+    dev_items: tuple[tuple[str, str], ...]
+    final_items: tuple[tuple[str, str], ...]
+    rl_items: tuple[tuple[str, str], ...]
+    confirm_items: tuple[tuple[str, str], ...]
+
+    def items_for(self, split: str) -> tuple[tuple[str, str], ...]:
+        if split == "pretrain":
+            return self.pretrain_items
+        bank = ENGLISH_SPLIT_BANKS.get(split)
+        if bank is None:
+            raise ValueError(f"unknown split: {split}")
+        return getattr(self, bank)
+
+
+@dataclass(frozen=True)
+class EnglishTask:
+    task_id: str
+    family: str
+    prompt: str
+    reference_completion: str
+    expected_answers: tuple[str, ...]
+
+    @property
+    def reference_source(self) -> str:
+        return self.prompt + self.reference_completion
+
+
+ENGLISH_FAMILIES = (
+    EnglishFamily(
+        "opposites",
+        pretrain_items=(
+            ("hot", "cold"), ("up", "down"), ("big", "small"), ("tall", "short"),
+            ("fast", "slow"), ("day", "night"), ("open", "closed"), ("happy", "sad"),
+            ("wet", "dry"), ("full", "empty"), ("young", "old"), ("high", "low"),
+            ("black", "white"), ("sweet", "sour"), ("smooth", "rough"), ("alive", "dead"),
+        ),
+        dev_items=(("in", "out"), ("on", "off"), ("near", "far"), ("early", "late")),
+        final_items=(("above", "below"), ("inside", "outside"), ("first", "last"), ("always", "never")),
+        rl_items=(
+            ("start", "stop"), ("push", "pull"), ("clean", "dirty"), ("strong", "weak"),
+            ("thick", "thin"), ("wide", "narrow"), ("front", "back"), ("top", "bottom"),
+        ),
+        confirm_items=(
+            ("left", "right"), ("asleep", "awake"), ("buy", "sell"), ("war", "peace"),
+            ("noisy", "quiet"), ("true", "false"), ("win", "lose"), ("enter", "exit"),
+        ),
+    ),
+    EnglishFamily(
+        "plurals",
+        pretrain_items=(
+            ("cat", "cats"), ("dog", "dogs"), ("book", "books"), ("car", "cars"),
+            ("tree", "trees"), ("house", "houses"), ("bird", "birds"), ("ball", "balls"),
+            ("cup", "cups"), ("chair", "chairs"), ("table", "tables"), ("apple", "apples"),
+            ("lamp", "lamps"), ("spoon", "spoons"), ("clock", "clocks"), ("desk", "desks"),
+        ),
+        dev_items=(("door", "doors"), ("window", "windows"), ("shoe", "shoes"), ("hat", "hats")),
+        final_items=(("fork", "forks"), ("plate", "plates"), ("cloud", "clouds"), ("island", "islands")),
+        rl_items=(
+            ("pen", "pens"), ("star", "stars"), ("flower", "flowers"), ("river", "rivers"),
+            ("street", "streets"), ("garden", "gardens"), ("bottle", "bottles"), ("ticket", "tickets"),
+        ),
+        confirm_items=(
+            ("cookie", "cookies"), ("picture", "pictures"), ("school", "schools"), ("friend", "friends"),
+            ("letter", "letters"), ("button", "buttons"), ("candle", "candles"), ("pillow", "pillows"),
+        ),
+    ),
+    EnglishFamily(
+        "completion",
+        pretrain_items=(
+            ("The cat sat on the", "mat"),
+            ("Twinkle twinkle little", "star"),
+            ("Humpty Dumpty sat on a", "wall"),
+            ("Jack and Jill went up the", "hill"),
+            ("Mary had a little", "lamb"),
+            ("Baa baa black", "sheep"),
+            ("Old MacDonald had a", "farm"),
+            ("Row row row your", "boat"),
+            ("Grass is", "green"),
+            ("The sky is", "blue"),
+            ("Snow is", "white"),
+            ("We sleep at", "night"),
+            ("A week has seven", "days"),
+            ("A triangle has three", "sides"),
+            ("Bees make", "honey"),
+            ("Cows give us", "milk"),
+        ),
+        dev_items=(
+            ("Rain rain go", "away"),
+            ("London bridge is falling", "down"),
+            ("The wheels on the bus go round and", "round"),
+            ("Head shoulders knees and", "toes"),
+        ),
+        final_items=(
+            ("We eat breakfast in the", "morning"),
+            ("An hour has sixty", "minutes"),
+            ("The sun rises in the", "east"),
+            ("A dozen is", "twelve"),
+        ),
+        rl_items=(
+            ("Once upon a", "time"),
+            ("Itsy bitsy spider climbed up the water", "spout"),
+            ("I'm a little teapot short and", "stout"),
+            ("This little piggy went to", "market"),
+            ("One two buckle my", "shoe"),
+            ("Five little monkeys jumping on the", "bed"),
+            ("Rock a bye baby on the tree", "top"),
+            ("Hush little baby don't say a", "word"),
+        ),
+        confirm_items=(
+            ("Hey diddle diddle the cat and the", "fiddle"),
+            ("Little Miss Muffet sat on a", "tuffet"),
+            ("Polly put the kettle", "on"),
+            ("Georgie Porgie pudding and", "pie"),
+            ("Star light star", "bright"),
+            ("If you're happy and you know it clap your", "hands"),
+            ("Pat a cake pat a cake baker's", "man"),
+            ("Teddy bear teddy bear turn", "around"),
+        ),
+    ),
+)
+ENGLISH_FAMILY_BY_NAME = {family.name: family for family in ENGLISH_FAMILIES}
+
+
+def english_prompt(family: str, cue: str) -> str:
+    if family == "opposites":
+        return f"Question: What is the opposite of {cue}?\nAnswer:"
+    if family == "plurals":
+        return f"Question: What is the plural of {cue}?\nAnswer:"
+    if family == "completion":
+        return f"Complete this sentence: {cue}"
+    raise ValueError(f"unknown English family: {family}")
+
+
+def make_english_task(family: EnglishFamily, *, split: str, index: int, cue: str, answer: str) -> EnglishTask:
+    return EnglishTask(
+        task_id=f"{split}-{family.name}-{index:03d}",
+        family=family.name,
+        prompt=english_prompt(family.name, cue),
+        reference_completion=f" {answer}",
+        expected_answers=(answer,),
+    )
+
+
+def frozen_english_tasks(split: str, *, per_family: int = 4) -> list[EnglishTask]:
+    if split not in ENGLISH_SPLIT_BANKS:
+        raise ValueError(f"unknown split: {split}")
+    tasks = []
+    for family in ENGLISH_FAMILIES:
+        items = family.items_for(split)
+        if per_family > len(items):
+            raise ValueError(f"{split} has only {len(items)} {family.name} items")
+        for index in range(per_family):
+            cue, answer = items[index]
+            tasks.append(make_english_task(family, split=split, index=index, cue=cue, answer=answer))
+    return tasks
+
+
+def build_english_task_suite(*, split: str, per_family: int = 4, seed: int | None = None) -> list[EnglishTask]:
+    tasks = frozen_english_tasks(split, per_family=per_family)
+    if seed is None:
+        return tasks
+    rng = random.Random(seed)
+    shuffled = list(tasks)
+    rng.shuffle(shuffled)
+    return shuffled
+
+
+def english_pretraining_text(index: int, *, seed: int = 42) -> str:
+    rng = random.Random(seed * 10_000_019 + index)
+    family = ENGLISH_FAMILIES[rng.randrange(len(ENGLISH_FAMILIES))]
+    items = family.pretrain_items
+    cue, answer = items[rng.randrange(len(items))]
+    task = make_english_task(family, split="pretrain", index=index, cue=cue, answer=answer)
+    return task.reference_source
+
+
+def sample_english_pretrain_texts(count: int, *, seed: int = 42) -> list[str]:
+    if count < 0:
+        raise ValueError("count must be non-negative")
+    return [english_pretraining_text(index, seed=seed) for index in range(count)]
