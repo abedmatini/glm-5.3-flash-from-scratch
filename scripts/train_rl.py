@@ -15,12 +15,12 @@ import torch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from glm53_flash import ByteTokenizer
-from glm53_flash.evaluator import evaluate_source
+from glm53_flash.evaluator import evaluate_completion, evaluate_source, reward_from_evaluation
 from glm53_flash.runtime import generate_group, load_checkpoint, save_checkpoint, sha256_file
-from glm53_flash.tasks import CodingTask, frozen_tasks
+from glm53_flash.tasks import CodingTask, EnglishTask, build_english_task_suite, frozen_tasks
 
 
-def schedule(tasks: list[CodingTask], groups: int, seed: int) -> list[CodingTask]:
+def schedule(tasks: list[CodingTask] | list[EnglishTask], groups: int, seed: int) -> list[CodingTask] | list[EnglishTask]:
     result = []
     epoch = 0
     while len(result) < groups:
@@ -37,13 +37,23 @@ def leave_one_out(rewards: list[float]) -> list[float]:
 
 
 def reward_for(
-    task: CodingTask,
+    task: CodingTask | EnglishTask,
     completion: str,
     mode: str,
     *,
     invalid_penalty: float,
     exact_bonus: float,
+    domain: str = "python",
 ) -> tuple[float, dict]:
+    if domain == "english" or isinstance(task, EnglishTask):
+        evaluation = evaluate_completion(task, completion)
+        reward = reward_from_evaluation(
+            evaluation,
+            mode=mode,
+            invalid_penalty=invalid_penalty,
+            exact_bonus=exact_bonus,
+        )
+        return reward, evaluation.to_dict()
     evaluation = evaluate_source(task, task.prompt + completion).to_dict()
     if mode == "binary":
         reward = 1.0 if evaluation["passed"] else (invalid_penalty if evaluation["status"] == "invalid" else 0.0)
@@ -97,6 +107,7 @@ def main() -> int:
     parser.add_argument("--tasks-per-family", type=int, default=4)
     parser.add_argument("--seed", type=int, default=31415)
     parser.add_argument("--device", choices=("auto", "cuda", "mps", "cpu"), default="auto")
+    parser.add_argument("--domain", choices=("python", "english"), default="python")
     args = parser.parse_args()
     if args.output.exists():
         raise FileExistsError(args.output)
@@ -130,7 +141,10 @@ def main() -> int:
                 parameter.requires_grad = True
     trainable_parameters = [parameter for parameter in model.parameters() if parameter.requires_grad]
     optimizer = torch.optim.AdamW(trainable_parameters, lr=args.learning_rate, weight_decay=0.0)
-    tasks = frozen_tasks("rl", per_family=args.tasks_per_family)
+    if args.domain == "english":
+        tasks = build_english_task_suite(split="rl", per_family=args.tasks_per_family)
+    else:
+        tasks = frozen_tasks("rl", per_family=args.tasks_per_family)
     selected_families = {value.strip() for value in args.families.split(",") if value.strip()}
     if selected_families:
         tasks = [task for task in tasks if task.family in selected_families]
@@ -162,6 +176,7 @@ def main() -> int:
                 args.reward_mode,
                 invalid_penalty=args.invalid_penalty,
                 exact_bonus=args.exact_bonus,
+                domain=args.domain,
             )
             rewards.append(reward)
             evaluations.append(evaluation)
@@ -217,6 +232,7 @@ def main() -> int:
         "schema_version": "1.0",
         "status": "complete",
         "stage": "executable_reward_rl",
+        "domain": args.domain,
         "algorithm": "RLOO",
         "initial_checkpoint": str(args.initial_checkpoint),
         "initial_checkpoint_sha256": sha256_file(args.initial_checkpoint / "model.pt"),

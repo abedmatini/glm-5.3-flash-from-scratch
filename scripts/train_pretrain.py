@@ -16,13 +16,17 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from glm53_flash import ByteTokenizer, GLM53FlashFromScratch, ModelConfig
 from glm53_flash.runtime import save_checkpoint
-from glm53_flash.tasks import pretraining_text
+from glm53_flash.tasks import pretraining_text, sample_english_pretrain_texts
 
 
-def batch_for(tokenizer: ByteTokenizer, *, step: int, batch_size: int, sequence_length: int, seed: int, device: torch.device) -> tuple[torch.Tensor, torch.Tensor, int]:
+def batch_for(tokenizer: ByteTokenizer, *, step: int, batch_size: int, sequence_length: int, seed: int, device: torch.device, domain: str = "python") -> tuple[torch.Tensor, torch.Tensor, int]:
     rows = []
-    for offset in range(batch_size):
-        text = pretraining_text(step * batch_size + offset, seed=seed)
+    if domain == "english":
+        start = step * batch_size
+        texts = sample_english_pretrain_texts(start + batch_size, seed=seed)[start:]
+    else:
+        texts = [pretraining_text(step * batch_size + offset, seed=seed) for offset in range(batch_size)]
+    for text in texts:
         ids = tokenizer.encode(text, bos=True, eos=True)
         if len(ids) > sequence_length + 1:
             raise ValueError(f"training example exceeds sequence length: {len(ids)}")
@@ -46,6 +50,7 @@ def main() -> int:
     parser.add_argument("--dim", type=int, default=192)
     parser.add_argument("--layers", type=int, default=12)
     parser.add_argument("--device", choices=("auto", "cuda", "mps", "cpu"), default="auto")
+    parser.add_argument("--domain", choices=("python", "english"), default="python")
     args = parser.parse_args()
     if args.output.exists():
         raise FileExistsError(args.output)
@@ -82,6 +87,7 @@ def main() -> int:
         inputs, labels, tokens = batch_for(
             tokenizer, step=step - 1, batch_size=args.batch_size,
             sequence_length=args.sequence_length, seed=args.seed, device=device,
+            domain=args.domain,
         )
         optimizer.zero_grad(set_to_none=True)
         with torch.autocast(
@@ -113,7 +119,8 @@ def main() -> int:
             print(json.dumps(row, sort_keys=True), flush=True)
         if step in checkpoints:
             saved = save_checkpoint(model, args.output / f"checkpoint-{step:04d}", {
-                "stage": "coding_pretraining", "seed": args.seed, "step": step,
+                "stage": "english_pretraining" if args.domain == "english" else "coding_pretraining",
+                "domain": args.domain, "seed": args.seed, "step": step,
                 "tokens_seen": tokens_seen, "parameter_counts": counts,
             })
             checkpoint_rows.append(dict(step=step, **saved))
@@ -122,7 +129,8 @@ def main() -> int:
     receipt = {
         "schema_version": "1.0",
         "status": "complete",
-        "stage": "coding_pretraining",
+        "stage": "english_pretraining" if args.domain == "english" else "coding_pretraining",
+        "domain": args.domain,
         "config": config.to_dict(),
         "parameter_counts": counts,
         "seed": args.seed,

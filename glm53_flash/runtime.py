@@ -10,7 +10,7 @@ import torch
 
 from .evaluator import completion_is_parseable
 from .model import GLM53FlashFromScratch, ModelConfig
-from .tasks import CodingTask
+from .tasks import CodingTask, EnglishTask
 from .tokenizer import ByteTokenizer
 
 
@@ -44,7 +44,7 @@ def load_checkpoint(path: Path, device: torch.device) -> GLM53FlashFromScratch:
 def generate_group(
     model: GLM53FlashFromScratch,
     tokenizer: ByteTokenizer,
-    task: CodingTask,
+    task: CodingTask | EnglishTask,
     *,
     group_size: int,
     max_new_tokens: int,
@@ -63,6 +63,7 @@ def generate_group(
     torch.manual_seed(seed)
     torch.cuda.manual_seed_all(seed)
     model.eval()
+    english = isinstance(task, EnglishTask)
     for _ in range(max_new_tokens):
         with torch.autocast(device_type="cuda", dtype=torch.bfloat16, enabled=rows.is_cuda):
             logits, _ = model(rows)
@@ -79,7 +80,12 @@ def generate_group(
             else:
                 completions[index].append(token)
                 text = tokenizer.decode(completions[index])
-                if token == tokenizer.eos_id or completion_is_parseable(task, text):
+                done = token == tokenizer.eos_id
+                if english:
+                    done = done or ("\n" in text) or ("\r" in text)
+                else:
+                    done = done or completion_is_parseable(task, text)
+                if done:
                     finished[index] = True
             appended.append(token)
         rows = torch.cat([rows, torch.tensor(appended, device=rows.device)[:, None]], dim=1)

@@ -13,9 +13,9 @@ import torch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from glm53_flash import ByteTokenizer
-from glm53_flash.evaluator import evaluate_source
+from glm53_flash.evaluator import evaluate_completion, evaluate_source
 from glm53_flash.runtime import generate_group, load_checkpoint, sha256_file
-from glm53_flash.tasks import frozen_tasks
+from glm53_flash.tasks import frozen_english_tasks, frozen_tasks
 
 
 def main() -> int:
@@ -28,6 +28,7 @@ def main() -> int:
     parser.add_argument("--seed", type=int, default=2026)
     parser.add_argument("--families", default="")
     parser.add_argument("--device", choices=("auto", "cuda", "mps", "cpu"), default="auto")
+    parser.add_argument("--domain", choices=("python", "english"), default="python")
     args = parser.parse_args()
     if args.output.exists():
         raise FileExistsError(args.output)
@@ -38,7 +39,11 @@ def main() -> int:
     device = torch.device(device_name)
     tokenizer = ByteTokenizer()
     model = load_checkpoint(args.checkpoint, device)
-    tasks = frozen_tasks(args.split, per_family=args.per_family)
+    tasks = (
+        frozen_english_tasks(args.split, per_family=args.per_family)
+        if args.domain == "english"
+        else frozen_tasks(args.split, per_family=args.per_family)
+    )
     selected_families = {value.strip() for value in args.families.split(",") if value.strip()}
     if selected_families:
         tasks = [task for task in tasks if task.family in selected_families]
@@ -53,9 +58,12 @@ def main() -> int:
             model, tokenizer, task, group_size=1, max_new_tokens=args.max_new_tokens,
             temperature=1.0, sample=False, seed=args.seed + index,
         )[0]
-        source = task.prompt + generated["completion"]
-        evaluation = evaluate_source(task, source).to_dict()
-        episodes.append({
+        if args.domain == "english":
+            evaluation = evaluate_completion(task, generated["completion"]).to_dict()
+        else:
+            source = task.prompt + generated["completion"]
+            evaluation = evaluate_source(task, source).to_dict()
+        episode = {
             "task_id": task.task_id,
             "family": task.family,
             "prompt": task.prompt,
@@ -64,7 +72,10 @@ def main() -> int:
             "generated_tokens": generated["tokens"],
             "hit_token_cap": generated["hit_token_cap"],
             "evaluation": evaluation,
-        })
+        }
+        if args.domain == "english":
+            episode["expected_answers"] = list(task.expected_answers)
+        episodes.append(episode)
         print(json.dumps({"task": task.task_id, "passed": evaluation["passed"], "tests": evaluation["tests_passed"]}), flush=True)
     if device.type == "cuda":
         torch.cuda.synchronize()
@@ -95,6 +106,7 @@ def main() -> int:
         "schema_version": "1.0",
         "status": "complete",
         "split": args.split,
+        "domain": args.domain,
         "checkpoint": str(args.checkpoint),
         "checkpoint_sha256": sha256_file(args.checkpoint / "model.pt"),
         "inference": {
