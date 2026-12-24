@@ -231,42 +231,115 @@ ENGLISH_FAMILIES = (
 ENGLISH_FAMILY_BY_NAME = {family.name: family for family in ENGLISH_FAMILIES}
 
 
-def english_prompt(family: str, cue: str) -> str:
-    if family == "opposites":
-        return f"Question: What is the opposite of {cue}?\nAnswer:"
-    if family == "plurals":
-        return f"Question: What is the plural of {cue}?\nAnswer:"
-    if family == "completion":
-        return f"Complete this sentence: {cue}"
+ENGLISH_SPLIT_MODES = ("disjoint", "phrasing")
+ENGLISH_PHRASINGS = ("A", "B")
+
+
+def phrasing_family_items(family: EnglishFamily) -> tuple[tuple[str, str], ...]:
+    """Return the balanced 40-item bank used by --english-split phrasing."""
+    if family.name == "plurals":
+        items = (
+            family.pretrain_items[:16]
+            + family.dev_items
+            + family.final_items
+            + family.rl_items[:8]
+            + family.confirm_items
+        )
+    else:
+        items = (
+            family.pretrain_items
+            + family.dev_items
+            + family.final_items
+            + family.rl_items
+            + family.confirm_items
+        )
+    if len(items) != 40:
+        raise ValueError(f"{family.name} phrasing bank must contain 40 items, got {len(items)}")
+    return items
+
+
+def english_prompt(family: str, cue: str, *, phrasing: str = "A") -> str:
+    if phrasing not in ENGLISH_PHRASINGS:
+        raise ValueError(f"unknown English phrasing: {phrasing}")
+    if phrasing == "A":
+        if family == "opposites":
+            return f"Question: What is the opposite of {cue}?\nAnswer:"
+        if family == "plurals":
+            return f"Question: What is the plural of {cue}?\nAnswer:"
+        if family == "completion":
+            return f"Complete this sentence: {cue}"
+    else:
+        if family == "opposites":
+            return f"Give the antonym of {cue}.\nAnswer:"
+        if family == "plurals":
+            return f"What is more than one {cue}?\nAnswer:"
+        if family == "completion":
+            return f"Finish the sentence: {cue}"
     raise ValueError(f"unknown English family: {family}")
 
 
-def make_english_task(family: EnglishFamily, *, split: str, index: int, cue: str, answer: str) -> EnglishTask:
+def make_english_task(
+    family: EnglishFamily,
+    *,
+    split: str,
+    index: int,
+    cue: str,
+    answer: str,
+    phrasing: str = "A",
+) -> EnglishTask:
     return EnglishTask(
         task_id=f"{split}-{family.name}-{index:03d}",
         family=family.name,
-        prompt=english_prompt(family.name, cue),
+        prompt=english_prompt(family.name, cue, phrasing=phrasing),
         reference_completion=f" {answer}",
         expected_answers=(answer,),
     )
 
 
-def frozen_english_tasks(split: str, *, per_family: int = 4) -> list[EnglishTask]:
+def _english_eval_phrasing(english_split: str, phrasing: str | None) -> str:
+    if english_split not in ENGLISH_SPLIT_MODES:
+        raise ValueError(f"unknown English split: {english_split}")
+    if phrasing is None:
+        return "B" if english_split == "phrasing" else "A"
+    if phrasing not in ENGLISH_PHRASINGS:
+        raise ValueError(f"unknown English phrasing: {phrasing}")
+    return phrasing
+
+
+def frozen_english_tasks(
+    split: str,
+    *,
+    per_family: int = 4,
+    english_split: str = "disjoint",
+    phrasing: str | None = None,
+) -> list[EnglishTask]:
     if split not in ENGLISH_SPLIT_BANKS:
         raise ValueError(f"unknown split: {split}")
+    prompt_phrasing = _english_eval_phrasing(english_split, phrasing)
     tasks = []
     for family in ENGLISH_FAMILIES:
         items = family.items_for(split)
+        if english_split == "phrasing" and family.name == "plurals" and split == "rl":
+            items = family.rl_items[:8]
         if per_family > len(items):
             raise ValueError(f"{split} has only {len(items)} {family.name} items")
         for index in range(per_family):
             cue, answer = items[index]
-            tasks.append(make_english_task(family, split=split, index=index, cue=cue, answer=answer))
+            tasks.append(make_english_task(
+                family, split=split, index=index, cue=cue, answer=answer, phrasing=prompt_phrasing,
+            ))
     return tasks
 
 
-def build_english_task_suite(*, split: str, per_family: int = 4, seed: int | None = None) -> list[EnglishTask]:
-    tasks = frozen_english_tasks(split, per_family=per_family)
+def build_english_task_suite(
+    *,
+    split: str,
+    per_family: int = 4,
+    seed: int | None = None,
+    english_split: str = "disjoint",
+    phrasing: str | None = None,
+) -> list[EnglishTask]:
+    tasks = frozen_english_tasks(split, per_family=per_family, english_split=english_split, phrasing=phrasing)
     if seed is None:
         return tasks
     rng = random.Random(seed)
@@ -275,16 +348,18 @@ def build_english_task_suite(*, split: str, per_family: int = 4, seed: int | Non
     return shuffled
 
 
-def english_pretraining_text(index: int, *, seed: int = 42) -> str:
+def english_pretraining_text(index: int, *, seed: int = 42, english_split: str = "disjoint") -> str:
+    if english_split not in ENGLISH_SPLIT_MODES:
+        raise ValueError(f"unknown English split: {english_split}")
     rng = random.Random(seed * 10_000_019 + index)
     family = ENGLISH_FAMILIES[rng.randrange(len(ENGLISH_FAMILIES))]
-    items = family.pretrain_items
+    items = phrasing_family_items(family) if english_split == "phrasing" else family.pretrain_items
     cue, answer = items[rng.randrange(len(items))]
-    task = make_english_task(family, split="pretrain", index=index, cue=cue, answer=answer)
+    task = make_english_task(family, split="pretrain", index=index, cue=cue, answer=answer, phrasing="A")
     return task.reference_source
 
 
-def sample_english_pretrain_texts(count: int, *, seed: int = 42) -> list[str]:
+def sample_english_pretrain_texts(count: int, *, seed: int = 42, english_split: str = "disjoint") -> list[str]:
     if count < 0:
         raise ValueError("count must be non-negative")
-    return [english_pretraining_text(index, seed=seed) for index in range(count)]
+    return [english_pretraining_text(index, seed=seed, english_split=english_split) for index in range(count)]

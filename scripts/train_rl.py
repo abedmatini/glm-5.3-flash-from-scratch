@@ -110,6 +110,7 @@ def main() -> int:
     parser.add_argument("--seed", type=int, default=31415)
     parser.add_argument("--device", choices=("auto", "cuda", "mps", "cpu"), default="auto")
     parser.add_argument("--domain", choices=("python", "english"), default="python")
+    parser.add_argument("--english-split", choices=("disjoint", "phrasing"), default="disjoint")
     args = parser.parse_args()
     if args.output.exists():
         raise FileExistsError(args.output)
@@ -146,7 +147,9 @@ def main() -> int:
     trainable_parameters = [parameter for parameter in model.parameters() if parameter.requires_grad]
     optimizer = torch.optim.AdamW(trainable_parameters, lr=args.learning_rate, weight_decay=0.0)
     if args.domain == "english":
-        tasks = build_english_task_suite(split="rl", per_family=args.tasks_per_family)
+        tasks = build_english_task_suite(
+            split="rl", per_family=args.tasks_per_family, english_split=args.english_split,
+        )
     else:
         tasks = frozen_tasks("rl", per_family=args.tasks_per_family)
     selected_families = {value.strip() for value in args.families.split(",") if value.strip()}
@@ -237,6 +240,7 @@ def main() -> int:
         "status": "complete",
         "stage": "executable_reward_rl",
         "domain": args.domain,
+        "english_split": args.english_split,
         "algorithm": "RLOO",
         "initial_checkpoint": str(args.initial_checkpoint),
         "initial_checkpoint_sha256": sha256_file(args.initial_checkpoint / "model.pt"),

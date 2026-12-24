@@ -29,6 +29,8 @@ def main() -> int:
     parser.add_argument("--families", default="")
     parser.add_argument("--device", choices=("auto", "cuda", "mps", "cpu"), default="auto")
     parser.add_argument("--domain", choices=("python", "english"), default="python")
+    parser.add_argument("--english-split", choices=("disjoint", "phrasing"), default="disjoint")
+    parser.add_argument("--english-phrasing", choices=("A", "B"), default=None)
     args = parser.parse_args()
     if args.output.exists():
         raise FileExistsError(args.output)
@@ -40,7 +42,12 @@ def main() -> int:
     tokenizer = ByteTokenizer()
     model = load_checkpoint(args.checkpoint, device)
     tasks = (
-        frozen_english_tasks(args.split, per_family=args.per_family)
+        frozen_english_tasks(
+            args.split,
+            per_family=args.per_family,
+            english_split=args.english_split,
+            phrasing=args.english_phrasing,
+        )
         if args.domain == "english"
         else frozen_tasks(args.split, per_family=args.per_family)
     )
@@ -107,6 +114,8 @@ def main() -> int:
         "status": "complete",
         "split": args.split,
         "domain": args.domain,
+        "english_split": args.english_split,
+        "english_phrasing": args.english_phrasing,
         "checkpoint": str(args.checkpoint),
         "checkpoint_sha256": sha256_file(args.checkpoint / "model.pt"),
         "inference": {

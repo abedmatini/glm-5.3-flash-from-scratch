@@ -19,11 +19,11 @@ from glm53_flash.runtime import save_checkpoint
 from glm53_flash.tasks import pretraining_text, sample_english_pretrain_texts
 
 
-def batch_for(tokenizer: ByteTokenizer, *, step: int, batch_size: int, sequence_length: int, seed: int, device: torch.device, domain: str = "python") -> tuple[torch.Tensor, torch.Tensor, int]:
+def batch_for(tokenizer: ByteTokenizer, *, step: int, batch_size: int, sequence_length: int, seed: int, device: torch.device, domain: str = "python", english_split: str = "disjoint") -> tuple[torch.Tensor, torch.Tensor, int]:
     rows = []
     if domain == "english":
         start = step * batch_size
-        texts = sample_english_pretrain_texts(start + batch_size, seed=seed)[start:]
+        texts = sample_english_pretrain_texts(start + batch_size, seed=seed, english_split=english_split)[start:]
     else:
         texts = [pretraining_text(step * batch_size + offset, seed=seed) for offset in range(batch_size)]
     for text in texts:
@@ -51,6 +51,7 @@ def main() -> int:
     parser.add_argument("--layers", type=int, default=12)
     parser.add_argument("--device", choices=("auto", "cuda", "mps", "cpu"), default="auto")
     parser.add_argument("--domain", choices=("python", "english"), default="python")
+    parser.add_argument("--english-split", choices=("disjoint", "phrasing"), default="disjoint")
     args = parser.parse_args()
     if args.output.exists():
         raise FileExistsError(args.output)
@@ -88,6 +89,7 @@ def main() -> int:
             tokenizer, step=step - 1, batch_size=args.batch_size,
             sequence_length=args.sequence_length, seed=args.seed, device=device,
             domain=args.domain,
+            english_split=args.english_split,
         )
         optimizer.zero_grad(set_to_none=True)
         with torch.autocast(
@@ -120,7 +122,7 @@ def main() -> int:
         if step in checkpoints:
             saved = save_checkpoint(model, args.output / f"checkpoint-{step:04d}", {
                 "stage": "english_pretraining" if args.domain == "english" else "coding_pretraining",
-                "domain": args.domain, "seed": args.seed, "step": step,
+                "domain": args.domain, "english_split": args.english_split, "seed": args.seed, "step": step,
                 "tokens_seen": tokens_seen, "parameter_counts": counts,
             })
             checkpoint_rows.append(dict(step=step, **saved))
@@ -131,6 +133,7 @@ def main() -> int:
         "status": "complete",
         "stage": "english_pretraining" if args.domain == "english" else "coding_pretraining",
         "domain": args.domain,
+        "english_split": args.english_split,
         "config": config.to_dict(),
         "parameter_counts": counts,
         "seed": args.seed,
