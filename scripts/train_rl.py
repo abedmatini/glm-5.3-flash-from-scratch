@@ -15,12 +15,13 @@ import torch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 
 from glm53_flash import ByteTokenizer
-from glm53_flash.evaluator import evaluate_source
+from glm53_flash.evaluator import evaluate_completion, evaluate_source, reward_from_evaluation
+from glm53_flash.games import GameTask
 from glm53_flash.runtime import generate_group, load_checkpoint, save_checkpoint, sha256_file
-from glm53_flash.tasks import CodingTask, frozen_tasks
+from glm53_flash.tasks import CodingTask, frozen_game_tasks, frozen_tasks
 
 
-def schedule(tasks: list[CodingTask], groups: int, seed: int) -> list[CodingTask]:
+def schedule(tasks: list[CodingTask] | list[GameTask], groups: int, seed: int) -> list[CodingTask] | list[GameTask]:
     result = []
     epoch = 0
     while len(result) < groups:
@@ -37,13 +38,25 @@ def leave_one_out(rewards: list[float]) -> list[float]:
 
 
 def reward_for(
-    task: CodingTask,
+    task: CodingTask | GameTask,
     completion: str,
     mode: str,
     *,
     invalid_penalty: float,
     exact_bonus: float,
+    domain: str = "python",
 ) -> tuple[float, dict]:
+    if domain in {"rps", "rpsls"} or isinstance(task, GameTask):
+        evaluation = evaluate_completion(task, completion)
+        reward = reward_from_evaluation(
+            evaluation,
+            mode=mode,
+            invalid_penalty=invalid_penalty,
+            exact_bonus=exact_bonus,
+            task=task if isinstance(task, GameTask) else None,
+            prediction=completion,
+        )
+        return reward, evaluation.to_dict()
     evaluation = evaluate_source(task, task.prompt + completion).to_dict()
     if mode == "binary":
         reward = 1.0 if evaluation["passed"] else (invalid_penalty if evaluation["status"] == "invalid" else 0.0)
@@ -90,18 +103,23 @@ def main() -> int:
     parser.add_argument("--temperature", type=float, default=0.8)
     parser.add_argument("--learning-rate", type=float, default=2e-5)
     parser.add_argument("--train-scope", choices=("all", "last-block", "last-block-head"), default="all")
-    parser.add_argument("--reward-mode", choices=("case-fraction", "binary"), default="case-fraction")
+    parser.add_argument("--reward-mode", choices=("case-fraction", "binary", "shaped"), default="case-fraction")
     parser.add_argument("--invalid-penalty", type=float, default=-0.1)
     parser.add_argument("--exact-bonus", type=float, default=0.0)
     parser.add_argument("--families", default="")
     parser.add_argument("--tasks-per-family", type=int, default=4)
     parser.add_argument("--seed", type=int, default=31415)
     parser.add_argument("--device", choices=("auto", "cuda", "mps", "cpu"), default="auto")
+    parser.add_argument("--domain", choices=("python", "rps", "rpsls"), default="python")
     args = parser.parse_args()
     if args.output.exists():
         raise FileExistsError(args.output)
     if args.group_size < 2:
         raise ValueError("RLOO requires group size at least two")
+    if args.reward_mode == "shaped" and args.domain == "python":
+        raise ValueError("shaped reward mode requires --domain rps or --domain rpsls")
+    if args.domain == "python" and args.reward_mode not in {"case-fraction", "binary"}:
+        raise ValueError("python domain supports case-fraction or binary reward")
     checkpoints = {int(value) for value in args.checkpoints.split(",") if value}
     if max(checkpoints) != args.groups:
         raise ValueError("final checkpoint must equal groups")
@@ -130,7 +148,10 @@ def main() -> int:
                 parameter.requires_grad = True
     trainable_parameters = [parameter for parameter in model.parameters() if parameter.requires_grad]
     optimizer = torch.optim.AdamW(trainable_parameters, lr=args.learning_rate, weight_decay=0.0)
-    tasks = frozen_tasks("rl", per_family=args.tasks_per_family)
+    if args.domain == "python":
+        tasks = frozen_tasks("rl", per_family=args.tasks_per_family)
+    else:
+        tasks = frozen_game_tasks(args.domain, "rl", per_family=args.tasks_per_family)
     selected_families = {value.strip() for value in args.families.split(",") if value.strip()}
     if selected_families:
         tasks = [task for task in tasks if task.family in selected_families]
@@ -162,6 +183,7 @@ def main() -> int:
                 args.reward_mode,
                 invalid_penalty=args.invalid_penalty,
                 exact_bonus=args.exact_bonus,
+                domain=args.domain,
             )
             rewards.append(reward)
             evaluations.append(evaluation)
@@ -217,6 +239,7 @@ def main() -> int:
         "schema_version": "1.0",
         "status": "complete",
         "stage": "executable_reward_rl",
+        "domain": args.domain,
         "algorithm": "RLOO",
         "initial_checkpoint": str(args.initial_checkpoint),
         "initial_checkpoint_sha256": sha256_file(args.initial_checkpoint / "model.pt"),

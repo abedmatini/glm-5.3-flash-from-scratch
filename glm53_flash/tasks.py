@@ -79,3 +79,13 @@ def pretraining_text(index: int, *, seed: int = 42) -> str:
     family = FAMILIES[rng.randrange(len(FAMILIES))]
     task = make_task(family, split="pretrain", index=index, seed=seed)
     return task.reference_source
+
+
+from .games import (  # noqa: E402  — re-export game helpers beside the coding corpus
+    GAME_DOMAINS,
+    GAME_FAMILIES,
+    GameTask,
+    frozen_game_tasks,
+    game_pretraining_text,
+    sample_game_pretrain_texts,
+)
