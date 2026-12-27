@@ -1,0 +1,426 @@
+{
+  "by_family": {
+    "counter": {
+      "solved": 0,
+      "tasks": 6,
+      "tests_passed": 0,
+      "tests_total": 6
+    },
+    "match": {
+      "solved": 2,
+      "tasks": 6,
+      "tests_passed": 2,
+      "tests_total": 6
+    },
+    "matchup": {
+      "solved": 0,
+      "tasks": 6,
+      "tests_passed": 0,
+      "tests_total": 6
+    }
+  },
+  "checkpoint": "artifacts/experiments/rps-rpsls-cpu/rps/rl/checkpoint-0024",
+  "checkpoint_sha256": "b0ae5877c683b780fe5b289d9ce3f9b8a737888cc248f7583d71b57f8574e25b",
+  "domain": "rps",
+  "elapsed_seconds": 4.278,
+  "episodes": [
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "failed",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 2"
+      ],
+      "family": "matchup",
+      "generated_completion": " Player 1\n",
+      "generated_tokens": 10,
+      "hit_token_cap": false,
+      "prompt": "RPS matchup: scissors versus rock.\nResult:",
+      "reference_completion": " Player 2\n",
+      "task_id": "confirm-rps-matchup-000"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "failed",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 2"
+      ],
+      "family": "matchup",
+      "generated_completion": " 1\n",
+      "generated_tokens": 3,
+      "hit_token_cap": false,
+      "prompt": "RPS matchup: rock versus paper.\nResult:",
+      "reference_completion": " Player 2\n",
+      "task_id": "confirm-rps-matchup-001"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "failed",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 2"
+      ],
+      "family": "matchup",
+      "generated_completion": " Player 1\n",
+      "generated_tokens": 10,
+      "hit_token_cap": false,
+      "prompt": "RPS matchup: paper versus scissors.\nResult:",
+      "reference_completion": " Player 2\n",
+      "task_id": "confirm-rps-matchup-002"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "failed",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Draw"
+      ],
+      "family": "matchup",
+      "generated_completion": " Player 1\n",
+      "generated_tokens": 10,
+      "hit_token_cap": false,
+      "prompt": "RPS matchup: scissors versus scissors.\nResult:",
+      "reference_completion": " Draw\n",
+      "task_id": "confirm-rps-matchup-003"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "failed",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 2"
+      ],
+      "family": "matchup",
+      "generated_completion": " Player 1\n",
+      "generated_tokens": 10,
+      "hit_token_cap": false,
+      "prompt": "In RPS, scissors is thrown against rock. Outcome:",
+      "reference_completion": " Player 2\n",
+      "task_id": "confirm-rps-matchup-004"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "failed",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 2"
+      ],
+      "family": "matchup",
+      "generated_completion": " 1\n",
+      "generated_tokens": 3,
+      "hit_token_cap": false,
+      "prompt": "In RPS, rock is thrown against paper. Outcome:",
+      "reference_completion": " Player 2\n",
+      "task_id": "confirm-rps-matchup-005"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "failed",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "paper"
+      ],
+      "family": "counter",
+      "generated_completion": " 1\n",
+      "generated_tokens": 3,
+      "hit_token_cap": false,
+      "prompt": "What is the RPS counter-move to rock?\nReply:",
+      "reference_completion": " paper\n",
+      "task_id": "confirm-rps-counter-000"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "failed",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "scissors"
+      ],
+      "family": "counter",
+      "generated_completion": " 1\n",
+      "generated_tokens": 3,
+      "hit_token_cap": false,
+      "prompt": "What is the RPS counter-move to paper?\nReply:",
+      "reference_completion": " scissors\n",
+      "task_id": "confirm-rps-counter-001"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "failed",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "rock"
+      ],
+      "family": "counter",
+      "generated_completion": " 1\n",
+      "generated_tokens": 3,
+      "hit_token_cap": false,
+      "prompt": "What is the RPS counter-move to scissors?\nReply:",
+      "reference_completion": " rock\n",
+      "task_id": "confirm-rps-counter-002"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "failed",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "paper"
+      ],
+      "family": "counter",
+      "generated_completion": " 1\n",
+      "generated_tokens": 3,
+      "hit_token_cap": false,
+      "prompt": "What is the RPS counter-move to rock?\nReply:",
+      "reference_completion": " paper\n",
+      "task_id": "confirm-rps-counter-003"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "failed",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "scissors"
+      ],
+      "family": "counter",
+      "generated_completion": " 1\n",
+      "generated_tokens": 3,
+      "hit_token_cap": false,
+      "prompt": "What is the RPS counter-move to paper?\nReply:",
+      "reference_completion": " scissors\n",
+      "task_id": "confirm-rps-counter-004"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "failed",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "rock"
+      ],
+      "family": "counter",
+      "generated_completion": " 1\n",
+      "generated_tokens": 3,
+      "hit_token_cap": false,
+      "prompt": "What is the RPS counter-move to scissors?\nReply:",
+      "reference_completion": " rock\n",
+      "task_id": "confirm-rps-counter-005"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 1.0,
+        "passed": true,
+        "status": "passed",
+        "tests_passed": 1,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 1"
+      ],
+      "family": "match",
+      "generated_completion": " Player 1\n",
+      "generated_tokens": 10,
+      "hit_token_cap": false,
+      "prompt": "Score this RPS match: rock/scissors | rock/rock | rock/scissors\nFinal winner:",
+      "reference_completion": " Player 1\n",
+      "task_id": "confirm-rps-match-000"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "failed",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 2"
+      ],
+      "family": "match",
+      "generated_completion": " Player 1\n",
+      "generated_tokens": 10,
+      "hit_token_cap": false,
+      "prompt": "Score this RPS match: paper/scissors | rock/rock | paper/scissors\nFinal winner:",
+      "reference_completion": " Player 2\n",
+      "task_id": "confirm-rps-match-001"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "failed",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Draw"
+      ],
+      "family": "match",
+      "generated_completion": " 1\n",
+      "generated_tokens": 3,
+      "hit_token_cap": false,
+      "prompt": "Score this RPS match: scissors/scissors | rock/paper | paper/rock\nFinal winner:",
+      "reference_completion": " Draw\n",
+      "task_id": "confirm-rps-match-002"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 1.0,
+        "passed": true,
+        "status": "passed",
+        "tests_passed": 1,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 1"
+      ],
+      "family": "match",
+      "generated_completion": " Player 1\n",
+      "generated_tokens": 10,
+      "hit_token_cap": false,
+      "prompt": "Score this RPS match: rock/scissors | rock/rock | scissors/scissors\nFinal winner:",
+      "reference_completion": " Player 1\n",
+      "task_id": "confirm-rps-match-003"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "failed",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 2"
+      ],
+      "family": "match",
+      "generated_completion": " 1\n",
+      "generated_tokens": 3,
+      "hit_token_cap": false,
+      "prompt": "Score this RPS match: rock/rock | paper/paper | paper/scissors\nFinal winner:",
+      "reference_completion": " Player 2\n",
+      "task_id": "confirm-rps-match-004"
+    },
+    {
+      "domain": "rps",
+      "evaluation": {
+        "message": "",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "failed",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Draw"
+      ],
+      "family": "match",
+      "generated_completion": " Player 1\n",
+      "generated_tokens": 10,
+      "hit_token_cap": false,
+      "prompt": "Score this RPS match: scissors/scissors | scissors/paper | paper/scissors\nFinal winner:",
+      "reference_completion": " Draw\n",
+      "task_id": "confirm-rps-match-005"
+    }
+  ],
+  "inference": {
+    "families": "all",
+    "greedy": true,
+    "max_new_tokens": 24,
+    "seed": 2026
+  },
+  "peak_vram_gib": null,
+  "schema_version": "1.0",
+  "split": "confirm",
+  "status": "complete",
+  "summary": {
+    "pass_at_1": 0.1111111111111111,
+    "tasks_solved": 2,
+    "tasks_total": 18,
+    "test_accuracy": 0.1111111111111111,
+    "tests_passed": 2,
+    "tests_total": 18,
+    "token_cap_hits": 0,
+    "valid_programs": 18
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "domain": "rpsls",
+  "parameter_counts": {
+    "active_per_token_estimate": 9805344,
+    "total": 25730592
+  },
+  "seed": 42,
+  "stage": "game_pretraining",
+  "step": 150,
+  "tokens_seen": 346253
+}

@@ -1,0 +1,1396 @@
+{
+  "batch_size": 32,
+  "checkpoints": [
+    {
+      "path": "artifacts/experiments/rps-rpsls-cpu/rpsls/pretrain/checkpoint-0000",
+      "step": 0,
+      "weights_sha256": "ec39968b24566e63b7b95b17851e9c819c1b4e8609451aac70748e3dc2e6c1f9"
+    },
+    {
+      "path": "artifacts/experiments/rps-rpsls-cpu/rpsls/pretrain/checkpoint-0150",
+      "step": 150,
+      "weights_sha256": "c659adb03ef9c6875a784e96b9e08dc6565f277e76a34baa6bca45d1ab8848b9"
+    }
+  ],
+  "config": {
+    "dim": 192,
+    "expert_hidden": 384,
+    "experts": 8,
+    "heads": 6,
+    "layers": 12,
+    "max_sequence_length": 192,
+    "sparse_stride": 32,
+    "sparse_window": 32,
+    "streams": 4,
+    "top_k": 2,
+    "vocab_size": 260
+  },
+  "device": "cpu",
+  "domain": "rpsls",
+  "elapsed_seconds": 560.425,
+  "learning_rate": 0.0003,
+  "parameter_counts": {
+    "active_per_token_estimate": 9805344,
+    "total": 25730592
+  },
+  "peak_vram_gib": null,
+  "schema_version": "1.0",
+  "seed": 42,
+  "sequence_length": 128,
+  "stage": "game_pretraining",
+  "status": "complete",
+  "steps": 150,
+  "tokens_seen": 346253,
+  "training_curve": [
+    {
+      "gradient_norm": 3.520782232284546,
+      "loss": 5.518434524536133,
+      "router_balance_loss": 0.007877924479544163,
+      "seconds": 4.4782,
+      "step": 1,
+      "tokens": 2105,
+      "tokens_seen": 2105
+    },
+    {
+      "gradient_norm": 2.787957191467285,
+      "loss": 4.938429832458496,
+      "router_balance_loss": 0.012982494197785854,
+      "seconds": 4.182,
+      "step": 2,
+      "tokens": 2340,
+      "tokens_seen": 4445
+    },
+    {
+      "gradient_norm": 2.541412115097046,
+      "loss": 4.652450084686279,
+      "router_balance_loss": 0.014316997490823269,
+      "seconds": 3.9545,
+      "step": 3,
+      "tokens": 2324,
+      "tokens_seen": 6769
+    },
+    {
+      "gradient_norm": 2.4359066486358643,
+      "loss": 4.496399402618408,
+      "router_balance_loss": 0.012380313128232956,
+      "seconds": 3.9053,
+      "step": 4,
+      "tokens": 2410,
+      "tokens_seen": 9179
+    },
+    {
+      "gradient_norm": 2.321124792098999,
+      "loss": 4.3793864250183105,
+      "router_balance_loss": 0.017716696485877037,
+      "seconds": 3.714,
+      "step": 5,
+      "tokens": 2223,
+      "tokens_seen": 11402
+    },
+    {
+      "gradient_norm": 2.2687857151031494,
+      "loss": 4.252649307250977,
+      "router_balance_loss": 0.017147671431303024,
+      "seconds": 3.5011,
+      "step": 6,
+      "tokens": 2213,
+      "tokens_seen": 13615
+    },
+    {
+      "gradient_norm": 2.2211456298828125,
+      "loss": 4.146827220916748,
+      "router_balance_loss": 0.01241783332079649,
+      "seconds": 3.7649,
+      "step": 7,
+      "tokens": 2234,
+      "tokens_seen": 15849
+    },
+    {
+      "gradient_norm": 2.185577869415283,
+      "loss": 4.002818584442139,
+      "router_balance_loss": 0.009848050773143768,
+      "seconds": 3.8013,
+      "step": 8,
+      "tokens": 2148,
+      "tokens_seen": 17997
+    },
+    {
+      "gradient_norm": 2.1868762969970703,
+      "loss": 3.8632774353027344,
+      "router_balance_loss": 0.007278036791831255,
+      "seconds": 3.9115,
+      "step": 9,
+      "tokens": 2516,
+      "tokens_seen": 20513
+    },
+    {
+      "gradient_norm": 2.1446402072906494,
+      "loss": 3.7167582511901855,
+      "router_balance_loss": 0.007998403161764145,
+      "seconds": 3.5366,
+      "step": 10,
+      "tokens": 2248,
+      "tokens_seen": 22761
+    },
+    {
+      "gradient_norm": 2.1346702575683594,
+      "loss": 3.614192247390747,
+      "router_balance_loss": 0.008169103413820267,
+      "seconds": 3.4272,
+      "step": 11,
+      "tokens": 2227,
+      "tokens_seen": 24988
+    },
+    {
+      "gradient_norm": 2.093825340270996,
+      "loss": 3.446209669113159,
+      "router_balance_loss": 0.007838940247893333,
+      "seconds": 4.0121,
+      "step": 12,
+      "tokens": 2488,
+      "tokens_seen": 27476
+    },
+    {
+      "gradient_norm": 2.082209825515747,
+      "loss": 3.3458244800567627,
+      "router_balance_loss": 0.009034561924636364,
+      "seconds": 3.8646,
+      "step": 13,
+      "tokens": 2400,
+      "tokens_seen": 29876
+    },
+    {
+      "gradient_norm": 2.0139381885528564,
+      "loss": 3.2327487468719482,
+      "router_balance_loss": 0.00880782213062048,
+      "seconds": 3.5937,
+      "step": 14,
+      "tokens": 2272,
+      "tokens_seen": 32148
+    },
+    {
+      "gradient_norm": 2.026428461074829,
+      "loss": 3.12781023979187,
+      "router_balance_loss": 0.009540753439068794,
+      "seconds": 3.7709,
+      "step": 15,
+      "tokens": 2353,
+      "tokens_seen": 34501
+    },
+    {
+      "gradient_norm": 2.0300471782684326,
+      "loss": 3.017188787460327,
+      "router_balance_loss": 0.009600240737199783,
+      "seconds": 3.9202,
+      "step": 16,
+      "tokens": 2314,
+      "tokens_seen": 36815
+    },
+    {
+      "gradient_norm": 2.009733200073242,
+      "loss": 2.9443650245666504,
+      "router_balance_loss": 0.008637074381113052,
+      "seconds": 3.8387,
+      "step": 17,
+      "tokens": 2462,
+      "tokens_seen": 39277
+    },
+    {
+      "gradient_norm": 2.011366128921509,
+      "loss": 2.834562063217163,
+      "router_balance_loss": 0.00860944390296936,
+      "seconds": 3.9799,
+      "step": 18,
+      "tokens": 2517,
+      "tokens_seen": 41794
+    },
+    {
+      "gradient_norm": 1.9455114603042603,
+      "loss": 2.7558507919311523,
+      "router_balance_loss": 0.009756446816027164,
+      "seconds": 3.8076,
+      "step": 19,
+      "tokens": 2335,
+      "tokens_seen": 44129
+    },
+    {
+      "gradient_norm": 1.957401990890503,
+      "loss": 2.647120237350464,
+      "router_balance_loss": 0.010430811904370785,
+      "seconds": 3.8561,
+      "step": 20,
+      "tokens": 2301,
+      "tokens_seen": 46430
+    },
+    {
+      "gradient_norm": 1.8828190565109253,
+      "loss": 2.5931758880615234,
+      "router_balance_loss": 0.011288161389529705,
+      "seconds": 3.7041,
+      "step": 21,
+      "tokens": 2195,
+      "tokens_seen": 48625
+    },
+    {
+      "gradient_norm": 1.8184207677841187,
+      "loss": 2.5125808715820312,
+      "router_balance_loss": 0.01093586627393961,
+      "seconds": 3.7005,
+      "step": 22,
+      "tokens": 2175,
+      "tokens_seen": 50800
+    },
+    {
+      "gradient_norm": 1.803776741027832,
+      "loss": 2.4226715564727783,
+      "router_balance_loss": 0.010057887062430382,
+      "seconds": 3.4045,
+      "step": 23,
+      "tokens": 2205,
+      "tokens_seen": 53005
+    },
+    {
+      "gradient_norm": 1.8740119934082031,
+      "loss": 2.3565900325775146,
+      "router_balance_loss": 0.009776520542800426,
+      "seconds": 3.7191,
+      "step": 24,
+      "tokens": 2289,
+      "tokens_seen": 55294
+    },
+    {
+      "gradient_norm": 1.8311388492584229,
+      "loss": 2.248656749725342,
+      "router_balance_loss": 0.008536620996892452,
+      "seconds": 3.8463,
+      "step": 25,
+      "tokens": 2520,
+      "tokens_seen": 57814
+    },
+    {
+      "gradient_norm": 1.861409306526184,
+      "loss": 2.206651210784912,
+      "router_balance_loss": 0.009081247262656689,
+      "seconds": 3.8297,
+      "step": 26,
+      "tokens": 2474,
+      "tokens_seen": 60288
+    },
+    {
+      "gradient_norm": 1.7665901184082031,
+      "loss": 2.1236910820007324,
+      "router_balance_loss": 0.009109357371926308,
+      "seconds": 3.9235,
+      "step": 27,
+      "tokens": 2337,
+      "tokens_seen": 62625
+    },
+    {
+      "gradient_norm": 1.7494832277297974,
+      "loss": 2.0323963165283203,
+      "router_balance_loss": 0.011344311758875847,
+      "seconds": 3.6548,
+      "step": 28,
+      "tokens": 2113,
+      "tokens_seen": 64738
+    },
+    {
+      "gradient_norm": 1.7872509956359863,
+      "loss": 2.0144846439361572,
+      "router_balance_loss": 0.011500179767608643,
+      "seconds": 4.1278,
+      "step": 29,
+      "tokens": 2293,
+      "tokens_seen": 67031
+    },
+    {
+      "gradient_norm": 2.022062301635742,
+      "loss": 1.9224804639816284,
+      "router_balance_loss": 0.01115886215120554,
+      "seconds": 3.5354,
+      "step": 30,
+      "tokens": 2167,
+      "tokens_seen": 69198
+    },
+    {
+      "gradient_norm": 1.7618603706359863,
+      "loss": 1.8478256464004517,
+      "router_balance_loss": 0.010182567872107029,
+      "seconds": 3.7419,
+      "step": 31,
+      "tokens": 2199,
+      "tokens_seen": 71397
+    },
+    {
+      "gradient_norm": 1.884395956993103,
+      "loss": 1.821040391921997,
+      "router_balance_loss": 0.009653791785240173,
+      "seconds": 3.8507,
+      "step": 32,
+      "tokens": 2344,
+      "tokens_seen": 73741
+    },
+    {
+      "gradient_norm": 3.3770856857299805,
+      "loss": 1.7693190574645996,
+      "router_balance_loss": 0.007856208831071854,
+      "seconds": 3.9188,
+      "step": 33,
+      "tokens": 2455,
+      "tokens_seen": 76196
+    },
+    {
+      "gradient_norm": 2.3488879203796387,
+      "loss": 1.7004826068878174,
+      "router_balance_loss": 0.013273247517645359,
+      "seconds": 3.5789,
+      "step": 34,
+      "tokens": 2107,
+      "tokens_seen": 78303
+    },
+    {
+      "gradient_norm": 2.572155475616455,
+      "loss": 1.6411176919937134,
+      "router_balance_loss": 0.007178133819252253,
+      "seconds": 3.9923,
+      "step": 35,
+      "tokens": 2633,
+      "tokens_seen": 80936
+    },
+    {
+      "gradient_norm": 2.530630350112915,
+      "loss": 1.5983545780181885,
+      "router_balance_loss": 0.010875558480620384,
+      "seconds": 3.6717,
+      "step": 36,
+      "tokens": 2114,
+      "tokens_seen": 83050
+    },
+    {
+      "gradient_norm": 2.363527536392212,
+      "loss": 1.5497034788131714,
+      "router_balance_loss": 0.008037167601287365,
+      "seconds": 3.7366,
+      "step": 37,
+      "tokens": 2326,
+      "tokens_seen": 85376
+    },
+    {
+      "gradient_norm": 2.5286166667938232,
+      "loss": 1.4831392765045166,
+      "router_balance_loss": 0.007848461158573627,
+      "seconds": 3.8233,
+      "step": 38,
+      "tokens": 2286,
+      "tokens_seen": 87662
+    },
+    {
+      "gradient_norm": 2.353522539138794,
+      "loss": 1.4004775285720825,
+      "router_balance_loss": 0.009658485651016235,
+      "seconds": 3.5444,
+      "step": 39,
+      "tokens": 2150,
+      "tokens_seen": 89812
+    },
+    {
+      "gradient_norm": 2.188265562057495,
+      "loss": 1.4085237979888916,
+      "router_balance_loss": 0.010537595488131046,
+      "seconds": 3.8119,
+      "step": 40,
+      "tokens": 2324,
+      "tokens_seen": 92136
+    },
+    {
+      "gradient_norm": 2.0413687229156494,
+      "loss": 1.3513420820236206,
+      "router_balance_loss": 0.009339174255728722,
+      "seconds": 3.8058,
+      "step": 41,
+      "tokens": 2266,
+      "tokens_seen": 94402
+    },
+    {
+      "gradient_norm": 2.7234535217285156,
+      "loss": 1.30563223361969,
+      "router_balance_loss": 0.006772689055651426,
+      "seconds": 3.7368,
+      "step": 42,
+      "tokens": 2360,
+      "tokens_seen": 96762
+    },
+    {
+      "gradient_norm": 2.40152645111084,
+      "loss": 1.2748677730560303,
+      "router_balance_loss": 0.005990799516439438,
+      "seconds": 3.8215,
+      "step": 43,
+      "tokens": 2449,
+      "tokens_seen": 99211
+    },
+    {
+      "gradient_norm": 3.173964500427246,
+      "loss": 1.2176817655563354,
+      "router_balance_loss": 0.006401067599654198,
+      "seconds": 3.6806,
+      "step": 44,
+      "tokens": 2371,
+      "tokens_seen": 101582
+    },
+    {
+      "gradient_norm": 2.6269431114196777,
+      "loss": 1.2203725576400757,
+      "router_balance_loss": 0.007556152064353228,
+      "seconds": 3.7796,
+      "step": 45,
+      "tokens": 2346,
+      "tokens_seen": 103928
+    },
+    {
+      "gradient_norm": 2.4889965057373047,
+      "loss": 1.128278374671936,
+      "router_balance_loss": 0.009646832011640072,
+      "seconds": 3.6176,
+      "step": 46,
+      "tokens": 2061,
+      "tokens_seen": 105989
+    },
+    {
+      "gradient_norm": 2.3266992568969727,
+      "loss": 1.107560396194458,
+      "router_balance_loss": 0.007142574526369572,
+      "seconds": 3.6173,
+      "step": 47,
+      "tokens": 2168,
+      "tokens_seen": 108157
+    },
+    {
+      "gradient_norm": 2.0636329650878906,
+      "loss": 1.0149821043014526,
+      "router_balance_loss": 0.0067642126232385635,
+      "seconds": 3.4207,
+      "step": 48,
+      "tokens": 2120,
+      "tokens_seen": 110277
+    },
+    {
+      "gradient_norm": 2.6455960273742676,
+      "loss": 1.0434805154800415,
+      "router_balance_loss": 0.006096919532865286,
+      "seconds": 3.4592,
+      "step": 49,
+      "tokens": 2331,
+      "tokens_seen": 112608
+    },
+    {
+      "gradient_norm": 2.1688926219940186,
+      "loss": 0.9827705025672913,
+      "router_balance_loss": 0.007919677533209324,
+      "seconds": 3.646,
+      "step": 50,
+      "tokens": 2173,
+      "tokens_seen": 114781
+    },
+    {
+      "gradient_norm": 2.6379048824310303,
+      "loss": 0.9955855011940002,
+      "router_balance_loss": 0.005594935268163681,
+      "seconds": 3.8183,
+      "step": 51,
+      "tokens": 2469,
+      "tokens_seen": 117250
+    },
+    {
+      "gradient_norm": 3.467515707015991,
+      "loss": 0.904758870601654,
+      "router_balance_loss": 0.006365688983350992,
+      "seconds": 3.5788,
+      "step": 52,
+      "tokens": 2065,
+      "tokens_seen": 119315
+    },
+    {
+      "gradient_norm": 3.6947600841522217,
+      "loss": 0.9175969362258911,
+      "router_balance_loss": 0.004355290904641151,
+      "seconds": 3.796,
+      "step": 53,
+      "tokens": 2428,
+      "tokens_seen": 121743
+    },
+    {
+      "gradient_norm": 4.561772346496582,
+      "loss": 0.885753870010376,
+      "router_balance_loss": 0.003970376681536436,
+      "seconds": 3.5987,
+      "step": 54,
+      "tokens": 2177,
+      "tokens_seen": 123920
+    },
+    {
+      "gradient_norm": 4.830545902252197,
+      "loss": 0.8984633684158325,
+      "router_balance_loss": 0.004219795111566782,
+      "seconds": 3.7234,
+      "step": 55,
+      "tokens": 2352,
+      "tokens_seen": 126272
+    },
+    {
+      "gradient_norm": 3.0331218242645264,
+      "loss": 0.8417823910713196,
+      "router_balance_loss": 0.004577611107379198,
+      "seconds": 3.7835,
+      "step": 56,
+      "tokens": 2477,
+      "tokens_seen": 128749
+    },
+    {
+      "gradient_norm": 2.520061731338501,
+      "loss": 0.7970231175422668,
+      "router_balance_loss": 0.004609046969562769,
+      "seconds": 3.8085,
+      "step": 57,
+      "tokens": 2510,
+      "tokens_seen": 131259
+    },
+    {
+      "gradient_norm": 2.0847768783569336,
+      "loss": 0.7745644450187683,
+      "router_balance_loss": 0.004236363805830479,
+      "seconds": 3.7381,
+      "step": 58,
+      "tokens": 2369,
+      "tokens_seen": 133628
+    },
+    {
+      "gradient_norm": 2.723773956298828,
+      "loss": 0.773257315158844,
+      "router_balance_loss": 0.004535930696874857,
+      "seconds": 3.7244,
+      "step": 59,
+      "tokens": 2360,
+      "tokens_seen": 135988
+    },
+    {
+      "gradient_norm": 2.0736639499664307,
+      "loss": 0.7443492412567139,
+      "router_balance_loss": 0.00495881075039506,
+      "seconds": 3.694,
+      "step": 60,
+      "tokens": 2149,
+      "tokens_seen": 138137
+    },
+    {
+      "gradient_norm": 3.0239202976226807,
+      "loss": 0.7131341695785522,
+      "router_balance_loss": 0.005054194014519453,
+      "seconds": 3.8538,
+      "step": 61,
+      "tokens": 2229,
+      "tokens_seen": 140366
+    },
+    {
+      "gradient_norm": 2.2144570350646973,
+      "loss": 0.6742739677429199,
+      "router_balance_loss": 0.00535303819924593,
+      "seconds": 3.8065,
+      "step": 62,
+      "tokens": 2253,
+      "tokens_seen": 142619
+    },
+    {
+      "gradient_norm": 3.966858148574829,
+      "loss": 0.6731646060943604,
+      "router_balance_loss": 0.004171458538621664,
+      "seconds": 3.724,
+      "step": 63,
+      "tokens": 2345,
+      "tokens_seen": 144964
+    },
+    {
+      "gradient_norm": 3.4388787746429443,
+      "loss": 0.6741899251937866,
+      "router_balance_loss": 0.004163417499512434,
+      "seconds": 3.8324,
+      "step": 64,
+      "tokens": 2426,
+      "tokens_seen": 147390
+    },
+    {
+      "gradient_norm": 2.8994710445404053,
+      "loss": 0.6571907997131348,
+      "router_balance_loss": 0.004217626992613077,
+      "seconds": 3.4263,
+      "step": 65,
+      "tokens": 2309,
+      "tokens_seen": 149699
+    },
+    {
+      "gradient_norm": 2.928828001022339,
+      "loss": 0.6649482250213623,
+      "router_balance_loss": 0.004301141481846571,
+      "seconds": 3.6918,
+      "step": 66,
+      "tokens": 2270,
+      "tokens_seen": 151969
+    },
+    {
+      "gradient_norm": 2.685098171234131,
+      "loss": 0.613993763923645,
+      "router_balance_loss": 0.0036606299690902233,
+      "seconds": 3.4405,
+      "step": 67,
+      "tokens": 2254,
+      "tokens_seen": 154223
+    },
+    {
+      "gradient_norm": 2.596120834350586,
+      "loss": 0.5911234021186829,
+      "router_balance_loss": 0.0026212804950773716,
+      "seconds": 3.6845,
+      "step": 68,
+      "tokens": 2248,
+      "tokens_seen": 156471
+    },
+    {
+      "gradient_norm": 1.9240089654922485,
+      "loss": 0.5840288996696472,
+      "router_balance_loss": 0.0028192142490297556,
+      "seconds": 3.3578,
+      "step": 69,
+      "tokens": 2149,
+      "tokens_seen": 158620
+    },
+    {
+      "gradient_norm": 1.9092260599136353,
+      "loss": 0.5856404304504395,
+      "router_balance_loss": 0.0036315089091658592,
+      "seconds": 3.8039,
+      "step": 70,
+      "tokens": 2401,
+      "tokens_seen": 161021
+    },
+    {
+      "gradient_norm": 1.927842378616333,
+      "loss": 0.5576154589653015,
+      "router_balance_loss": 0.002272079000249505,
+      "seconds": 3.6093,
+      "step": 71,
+      "tokens": 2468,
+      "tokens_seen": 163489
+    },
+    {
+      "gradient_norm": 1.7099099159240723,
+      "loss": 0.518191397190094,
+      "router_balance_loss": 0.00356695638038218,
+      "seconds": 3.6513,
+      "step": 72,
+      "tokens": 2146,
+      "tokens_seen": 165635
+    },
+    {
+      "gradient_norm": 1.5029939413070679,
+      "loss": 0.5221999287605286,
+      "router_balance_loss": 0.003393873106688261,
+      "seconds": 3.8828,
+      "step": 73,
+      "tokens": 2573,
+      "tokens_seen": 168208
+    },
+    {
+      "gradient_norm": 2.182093858718872,
+      "loss": 0.5075280666351318,
+      "router_balance_loss": 0.004267588723450899,
+      "seconds": 3.618,
+      "step": 74,
+      "tokens": 2101,
+      "tokens_seen": 170309
+    },
+    {
+      "gradient_norm": 2.0882551670074463,
+      "loss": 0.506158709526062,
+      "router_balance_loss": 0.00472024641931057,
+      "seconds": 3.834,
+      "step": 75,
+      "tokens": 2516,
+      "tokens_seen": 172825
+    },
+    {
+      "gradient_norm": 2.1397721767425537,
+      "loss": 0.46372562646865845,
+      "router_balance_loss": 0.0032703543547540903,
+      "seconds": 3.9904,
+      "step": 76,
+      "tokens": 2504,
+      "tokens_seen": 175329
+    },
+    {
+      "gradient_norm": 1.889387607574463,
+      "loss": 0.4739386737346649,
+      "router_balance_loss": 0.0026067725848406553,
+      "seconds": 4.0822,
+      "step": 77,
+      "tokens": 2543,
+      "tokens_seen": 177872
+    },
+    {
+      "gradient_norm": 1.5019505023956299,
+      "loss": 0.45754674077033997,
+      "router_balance_loss": 0.0028994542080909014,
+      "seconds": 3.8694,
+      "step": 78,
+      "tokens": 2352,
+      "tokens_seen": 180224
+    },
+    {
+      "gradient_norm": 1.8116062879562378,
+      "loss": 0.44045811891555786,
+      "router_balance_loss": 0.002769801300019026,
+      "seconds": 3.5553,
+      "step": 79,
+      "tokens": 2096,
+      "tokens_seen": 182320
+    },
+    {
+      "gradient_norm": 1.2619295120239258,
+      "loss": 0.42062869668006897,
+      "router_balance_loss": 0.0024277856573462486,
+      "seconds": 3.8579,
+      "step": 80,
+      "tokens": 2403,
+      "tokens_seen": 184723
+    },
+    {
+      "gradient_norm": 1.289788842201233,
+      "loss": 0.4205196797847748,
+      "router_balance_loss": 0.003339300863444805,
+      "seconds": 3.6823,
+      "step": 81,
+      "tokens": 2180,
+      "tokens_seen": 186903
+    },
+    {
+      "gradient_norm": 0.7897355556488037,
+      "loss": 0.3930310308933258,
+      "router_balance_loss": 0.0024379186797887087,
+      "seconds": 3.6549,
+      "step": 82,
+      "tokens": 2233,
+      "tokens_seen": 189136
+    },
+    {
+      "gradient_norm": 1.337303876876831,
+      "loss": 0.38047829270362854,
+      "router_balance_loss": 0.001894044573418796,
+      "seconds": 3.7181,
+      "step": 83,
+      "tokens": 2137,
+      "tokens_seen": 191273
+    },
+    {
+      "gradient_norm": 1.1406569480895996,
+      "loss": 0.37368372082710266,
+      "router_balance_loss": 0.0018214562442153692,
+      "seconds": 3.5808,
+      "step": 84,
+      "tokens": 2422,
+      "tokens_seen": 193695
+    },
+    {
+      "gradient_norm": 1.0130125284194946,
+      "loss": 0.3717173635959625,
+      "router_balance_loss": 0.0017899933736771345,
+      "seconds": 3.879,
+      "step": 85,
+      "tokens": 2376,
+      "tokens_seen": 196071
+    },
+    {
+      "gradient_norm": 0.6945544481277466,
+      "loss": 0.34647324681282043,
+      "router_balance_loss": 0.0022852972615510225,
+      "seconds": 3.4313,
+      "step": 86,
+      "tokens": 2279,
+      "tokens_seen": 198350
+    },
+    {
+      "gradient_norm": 0.8433640003204346,
+      "loss": 0.34499114751815796,
+      "router_balance_loss": 0.0022155321203172207,
+      "seconds": 3.7885,
+      "step": 87,
+      "tokens": 2351,
+      "tokens_seen": 200701
+    },
+    {
+      "gradient_norm": 0.7195982336997986,
+      "loss": 0.33999836444854736,
+      "router_balance_loss": 0.002414038171991706,
+      "seconds": 3.5261,
+      "step": 88,
+      "tokens": 2293,
+      "tokens_seen": 202994
+    },
+    {
+      "gradient_norm": 1.67289137840271,
+      "loss": 0.3331189751625061,
+      "router_balance_loss": 0.002460777061060071,
+      "seconds": 3.7114,
+      "step": 89,
+      "tokens": 2161,
+      "tokens_seen": 205155
+    },
+    {
+      "gradient_norm": 2.1157448291778564,
+      "loss": 0.3376430571079254,
+      "router_balance_loss": 0.0018393895588815212,
+      "seconds": 3.8419,
+      "step": 90,
+      "tokens": 2471,
+      "tokens_seen": 207626
+    },
+    {
+      "gradient_norm": 2.4523816108703613,
+      "loss": 0.3261055052280426,
+      "router_balance_loss": 0.0016220436664298177,
+      "seconds": 3.7825,
+      "step": 91,
+      "tokens": 2389,
+      "tokens_seen": 210015
+    },
+    {
+      "gradient_norm": 1.8056195974349976,
+      "loss": 0.31460705399513245,
+      "router_balance_loss": 0.0017812701407819986,
+      "seconds": 3.6506,
+      "step": 92,
+      "tokens": 2208,
+      "tokens_seen": 212223
+    },
+    {
+      "gradient_norm": 2.572603464126587,
+      "loss": 0.30038028955459595,
+      "router_balance_loss": 0.0016065799864009023,
+      "seconds": 3.6039,
+      "step": 93,
+      "tokens": 2153,
+      "tokens_seen": 214376
+    },
+    {
+      "gradient_norm": 3.0866329669952393,
+      "loss": 0.3344436585903168,
+      "router_balance_loss": 0.0020951542537659407,
+      "seconds": 3.3897,
+      "step": 94,
+      "tokens": 2161,
+      "tokens_seen": 216537
+    },
+    {
+      "gradient_norm": 1.6949522495269775,
+      "loss": 0.3203071653842926,
+      "router_balance_loss": 0.0025371082592755556,
+      "seconds": 3.5921,
+      "step": 95,
+      "tokens": 2110,
+      "tokens_seen": 218647
+    },
+    {
+      "gradient_norm": 3.078554391860962,
+      "loss": 0.3160093426704407,
+      "router_balance_loss": 0.0021821169648319483,
+      "seconds": 3.6984,
+      "step": 96,
+      "tokens": 2228,
+      "tokens_seen": 220875
+    },
+    {
+      "gradient_norm": 2.0730578899383545,
+      "loss": 0.3064799904823303,
+      "router_balance_loss": 0.0021309733856469393,
+      "seconds": 3.333,
+      "step": 97,
+      "tokens": 2196,
+      "tokens_seen": 223071
+    },
+    {
+      "gradient_norm": 1.6329604387283325,
+      "loss": 0.31579577922821045,
+      "router_balance_loss": 0.0022582681849598885,
+      "seconds": 3.7063,
+      "step": 98,
+      "tokens": 2249,
+      "tokens_seen": 225320
+    },
+    {
+      "gradient_norm": 3.4670839309692383,
+      "loss": 0.3079168200492859,
+      "router_balance_loss": 0.002021942287683487,
+      "seconds": 3.491,
+      "step": 99,
+      "tokens": 2502,
+      "tokens_seen": 227822
+    },
+    {
+      "gradient_norm": 2.158252716064453,
+      "loss": 0.2930619418621063,
+      "router_balance_loss": 0.0019563131500035524,
+      "seconds": 3.8119,
+      "step": 100,
+      "tokens": 2497,
+      "tokens_seen": 230319
+    },
+    {
+      "gradient_norm": 1.639251708984375,
+      "loss": 0.27880197763442993,
+      "router_balance_loss": 0.0013060352066531777,
+      "seconds": 3.7567,
+      "step": 101,
+      "tokens": 2308,
+      "tokens_seen": 232627
+    },
+    {
+      "gradient_norm": 1.5426673889160156,
+      "loss": 0.2914094626903534,
+      "router_balance_loss": 0.0017442794051021338,
+      "seconds": 3.8154,
+      "step": 102,
+      "tokens": 2482,
+      "tokens_seen": 235109
+    },
+    {
+      "gradient_norm": 1.0861825942993164,
+      "loss": 0.2772708237171173,
+      "router_balance_loss": 0.0021575510036200285,
+      "seconds": 3.7164,
+      "step": 103,
+      "tokens": 2240,
+      "tokens_seen": 237349
+    },
+    {
+      "gradient_norm": 2.5984933376312256,
+      "loss": 0.26378077268600464,
+      "router_balance_loss": 0.0018296469934284687,
+      "seconds": 3.7251,
+      "step": 104,
+      "tokens": 2366,
+      "tokens_seen": 239715
+    },
+    {
+      "gradient_norm": 2.0051991939544678,
+      "loss": 0.26784881949424744,
+      "router_balance_loss": 0.0018276764312759042,
+      "seconds": 3.8864,
+      "step": 105,
+      "tokens": 2648,
+      "tokens_seen": 242363
+    },
+    {
+      "gradient_norm": 0.8271306157112122,
+      "loss": 0.24625404179096222,
+      "router_balance_loss": 0.0018174342112615705,
+      "seconds": 3.6947,
+      "step": 106,
+      "tokens": 2354,
+      "tokens_seen": 244717
+    },
+    {
+      "gradient_norm": 2.603259563446045,
+      "loss": 0.2716587781906128,
+      "router_balance_loss": 0.001641696086153388,
+      "seconds": 3.4964,
+      "step": 107,
+      "tokens": 2259,
+      "tokens_seen": 246976
+    },
+    {
+      "gradient_norm": 0.9839109778404236,
+      "loss": 0.24761146306991577,
+      "router_balance_loss": 0.0015001802239567041,
+      "seconds": 3.7481,
+      "step": 108,
+      "tokens": 2438,
+      "tokens_seen": 249414
+    },
+    {
+      "gradient_norm": 2.0134034156799316,
+      "loss": 0.2415674477815628,
+      "router_balance_loss": 0.0023667204659432173,
+      "seconds": 3.5433,
+      "step": 109,
+      "tokens": 2112,
+      "tokens_seen": 251526
+    },
+    {
+      "gradient_norm": 1.786469578742981,
+      "loss": 0.24987511336803436,
+      "router_balance_loss": 0.00234678341075778,
+      "seconds": 3.642,
+      "step": 110,
+      "tokens": 2215,
+      "tokens_seen": 253741
+    },
+    {
+      "gradient_norm": 1.4133661985397339,
+      "loss": 0.23816034197807312,
+      "router_balance_loss": 0.0018559425370767713,
+      "seconds": 3.5835,
+      "step": 111,
+      "tokens": 2306,
+      "tokens_seen": 256047
+    },
+    {
+      "gradient_norm": 2.5795164108276367,
+      "loss": 0.23562513291835785,
+      "router_balance_loss": 0.0017299235332757235,
+      "seconds": 3.7698,
+      "step": 112,
+      "tokens": 2286,
+      "tokens_seen": 258333
+    },
+    {
+      "gradient_norm": 2.2741403579711914,
+      "loss": 0.24498732388019562,
+      "router_balance_loss": 0.002216172404587269,
+      "seconds": 3.7206,
+      "step": 113,
+      "tokens": 2140,
+      "tokens_seen": 260473
+    },
+    {
+      "gradient_norm": 1.4841111898422241,
+      "loss": 0.2428116798400879,
+      "router_balance_loss": 0.0017281202599406242,
+      "seconds": 3.8473,
+      "step": 114,
+      "tokens": 2380,
+      "tokens_seen": 262853
+    },
+    {
+      "gradient_norm": 0.43052321672439575,
+      "loss": 0.2260562628507614,
+      "router_balance_loss": 0.0017597514670342207,
+      "seconds": 4.0575,
+      "step": 115,
+      "tokens": 2649,
+      "tokens_seen": 265502
+    },
+    {
+      "gradient_norm": 2.511378526687622,
+      "loss": 0.23212039470672607,
+      "router_balance_loss": 0.0025201186072081327,
+      "seconds": 3.628,
+      "step": 116,
+      "tokens": 2265,
+      "tokens_seen": 267767
+    },
+    {
+      "gradient_norm": 1.7209004163742065,
+      "loss": 0.23100392520427704,
+      "router_balance_loss": 0.00281374529004097,
+      "seconds": 3.6953,
+      "step": 117,
+      "tokens": 2157,
+      "tokens_seen": 269924
+    },
+    {
+      "gradient_norm": 1.5502687692642212,
+      "loss": 0.2209237664937973,
+      "router_balance_loss": 0.0018581176409497857,
+      "seconds": 3.5268,
+      "step": 118,
+      "tokens": 2449,
+      "tokens_seen": 272373
+    },
+    {
+      "gradient_norm": 1.1278854608535767,
+      "loss": 0.2213272601366043,
+      "router_balance_loss": 0.0029825461097061634,
+      "seconds": 3.5564,
+      "step": 119,
+      "tokens": 2086,
+      "tokens_seen": 274459
+    },
+    {
+      "gradient_norm": 1.4417140483856201,
+      "loss": 0.22873128950595856,
+      "router_balance_loss": 0.0015893421368673444,
+      "seconds": 3.56,
+      "step": 120,
+      "tokens": 2529,
+      "tokens_seen": 276988
+    },
+    {
+      "gradient_norm": 1.4192239046096802,
+      "loss": 0.20825031399726868,
+      "router_balance_loss": 0.0018837283132597804,
+      "seconds": 3.6179,
+      "step": 121,
+      "tokens": 2235,
+      "tokens_seen": 279223
+    },
+    {
+      "gradient_norm": 1.377218246459961,
+      "loss": 0.21735870838165283,
+      "router_balance_loss": 0.002110983245074749,
+      "seconds": 3.3947,
+      "step": 122,
+      "tokens": 2158,
+      "tokens_seen": 281381
+    },
+    {
+      "gradient_norm": 1.4787400960922241,
+      "loss": 0.22835026681423187,
+      "router_balance_loss": 0.0014667510986328125,
+      "seconds": 3.7478,
+      "step": 123,
+      "tokens": 2386,
+      "tokens_seen": 283767
+    },
+    {
+      "gradient_norm": 0.6768685579299927,
+      "loss": 0.21083615720272064,
+      "router_balance_loss": 0.002816766267642379,
+      "seconds": 3.3635,
+      "step": 124,
+      "tokens": 2070,
+      "tokens_seen": 285837
+    },
+    {
+      "gradient_norm": 0.5375903844833374,
+      "loss": 0.19784747064113617,
+      "router_balance_loss": 0.00195792387239635,
+      "seconds": 3.7579,
+      "step": 125,
+      "tokens": 2347,
+      "tokens_seen": 288184
+    },
+    {
+      "gradient_norm": 0.9503304362297058,
+      "loss": 0.19562049210071564,
+      "router_balance_loss": 0.0021876348182559013,
+      "seconds": 3.6773,
+      "step": 126,
+      "tokens": 2311,
+      "tokens_seen": 290495
+    },
+    {
+      "gradient_norm": 0.7717462182044983,
+      "loss": 0.20392125844955444,
+      "router_balance_loss": 0.001950943609699607,
+      "seconds": 3.8614,
+      "step": 127,
+      "tokens": 2418,
+      "tokens_seen": 292913
+    },
+    {
+      "gradient_norm": 0.7428511381149292,
+      "loss": 0.19458967447280884,
+      "router_balance_loss": 0.0019828989170491695,
+      "seconds": 3.7775,
+      "step": 128,
+      "tokens": 2427,
+      "tokens_seen": 295340
+    },
+    {
+      "gradient_norm": 0.31505656242370605,
+      "loss": 0.19100213050842285,
+      "router_balance_loss": 0.0027206686791032553,
+      "seconds": 3.841,
+      "step": 129,
+      "tokens": 2372,
+      "tokens_seen": 297712
+    },
+    {
+      "gradient_norm": 0.4790267050266266,
+      "loss": 0.18932011723518372,
+      "router_balance_loss": 0.003559982869774103,
+      "seconds": 3.6232,
+      "step": 130,
+      "tokens": 2100,
+      "tokens_seen": 299812
+    },
+    {
+      "gradient_norm": 0.7393214106559753,
+      "loss": 0.17527759075164795,
+      "router_balance_loss": 0.003162919543683529,
+      "seconds": 3.7862,
+      "step": 131,
+      "tokens": 2237,
+      "tokens_seen": 302049
+    },
+    {
+      "gradient_norm": 0.4802912771701813,
+      "loss": 0.1749490648508072,
+      "router_balance_loss": 0.002922584768384695,
+      "seconds": 3.8217,
+      "step": 132,
+      "tokens": 2235,
+      "tokens_seen": 304284
+    },
+    {
+      "gradient_norm": 0.5783249139785767,
+      "loss": 0.17308460175991058,
+      "router_balance_loss": 0.002705772640183568,
+      "seconds": 3.5645,
+      "step": 133,
+      "tokens": 2320,
+      "tokens_seen": 306604
+    },
+    {
+      "gradient_norm": 0.31099408864974976,
+      "loss": 0.17988812923431396,
+      "router_balance_loss": 0.0028723510913550854,
+      "seconds": 3.7395,
+      "step": 134,
+      "tokens": 2328,
+      "tokens_seen": 308932
+    },
+    {
+      "gradient_norm": 0.3012026250362396,
+      "loss": 0.17802150547504425,
+      "router_balance_loss": 0.002903586020693183,
+      "seconds": 3.7336,
+      "step": 135,
+      "tokens": 2211,
+      "tokens_seen": 311143
+    },
+    {
+      "gradient_norm": 0.5393322706222534,
+      "loss": 0.16902771592140198,
+      "router_balance_loss": 0.0027442704886198044,
+      "seconds": 3.7349,
+      "step": 136,
+      "tokens": 2242,
+      "tokens_seen": 313385
+    },
+    {
+      "gradient_norm": 0.29378655552864075,
+      "loss": 0.1630460023880005,
+      "router_balance_loss": 0.002550304401665926,
+      "seconds": 3.7817,
+      "step": 137,
+      "tokens": 2317,
+      "tokens_seen": 315702
+    },
+    {
+      "gradient_norm": 0.7842416167259216,
+      "loss": 0.175667867064476,
+      "router_balance_loss": 0.002468670252710581,
+      "seconds": 3.8737,
+      "step": 138,
+      "tokens": 2413,
+      "tokens_seen": 318115
+    },
+    {
+      "gradient_norm": 0.3808143734931946,
+      "loss": 0.17091432213783264,
+      "router_balance_loss": 0.0028108207043260336,
+      "seconds": 3.8559,
+      "step": 139,
+      "tokens": 2244,
+      "tokens_seen": 320359
+    },
+    {
+      "gradient_norm": 0.30904337763786316,
+      "loss": 0.1684941202402115,
+      "router_balance_loss": 0.002836060943081975,
+      "seconds": 3.8913,
+      "step": 140,
+      "tokens": 2380,
+      "tokens_seen": 322739
+    },
+    {
+      "gradient_norm": 0.2793273627758026,
+      "loss": 0.1599925458431244,
+      "router_balance_loss": 0.0028534368611872196,
+      "seconds": 3.8873,
+      "step": 141,
+      "tokens": 2247,
+      "tokens_seen": 324986
+    },
+    {
+      "gradient_norm": 1.0115286111831665,
+      "loss": 0.17151053249835968,
+      "router_balance_loss": 0.0031542677897959948,
+      "seconds": 4.0023,
+      "step": 142,
+      "tokens": 2424,
+      "tokens_seen": 327410
+    },
+    {
+      "gradient_norm": 0.36390310525894165,
+      "loss": 0.15511775016784668,
+      "router_balance_loss": 0.0032249705400317907,
+      "seconds": 3.8613,
+      "step": 143,
+      "tokens": 2195,
+      "tokens_seen": 329605
+    },
+    {
+      "gradient_norm": 0.5687110424041748,
+      "loss": 0.1655385047197342,
+      "router_balance_loss": 0.003280513221397996,
+      "seconds": 3.8994,
+      "step": 144,
+      "tokens": 2304,
+      "tokens_seen": 331909
+    },
+    {
+      "gradient_norm": 1.1395680904388428,
+      "loss": 0.16398100554943085,
+      "router_balance_loss": 0.0031204798724502325,
+      "seconds": 3.8771,
+      "step": 145,
+      "tokens": 2343,
+      "tokens_seen": 334252
+    },
+    {
+      "gradient_norm": 0.43253856897354126,
+      "loss": 0.15996511280536652,
+      "router_balance_loss": 0.0028982546646147966,
+      "seconds": 3.5816,
+      "step": 146,
+      "tokens": 2365,
+      "tokens_seen": 336617
+    },
+    {
+      "gradient_norm": 0.6117041707038879,
+      "loss": 0.16093920171260834,
+      "router_balance_loss": 0.00322302570566535,
+      "seconds": 3.7539,
+      "step": 147,
+      "tokens": 2368,
+      "tokens_seen": 338985
+    },
+    {
+      "gradient_norm": 0.34444427490234375,
+      "loss": 0.1522529423236847,
+      "router_balance_loss": 0.0027140292804688215,
+      "seconds": 3.843,
+      "step": 148,
+      "tokens": 2458,
+      "tokens_seen": 341443
+    },
+    {
+      "gradient_norm": 0.8209952116012573,
+      "loss": 0.14357984066009521,
+      "router_balance_loss": 0.0029053962789475918,
+      "seconds": 3.9265,
+      "step": 149,
+      "tokens": 2363,
+      "tokens_seen": 343806
+    },
+    {
+      "gradient_norm": 0.30748921632766724,
+      "loss": 0.1511864811182022,
+      "router_balance_loss": 0.002704770304262638,
+      "seconds": 3.96,
+      "step": 150,
+      "tokens": 2447,
+      "tokens_seen": 346253
+    }
+  ]
+}

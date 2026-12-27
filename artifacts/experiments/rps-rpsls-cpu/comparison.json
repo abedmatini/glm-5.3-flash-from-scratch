@@ -1,0 +1,754 @@
+{
+  "batch_size": 32,
+  "domains": {
+    "rps": {
+      "evals": {
+        "pretrain_confirm": {
+          "by_family": {
+            "counter": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            },
+            "match": {
+              "solved": 2,
+              "tasks": 6,
+              "tests_passed": 2,
+              "tests_total": 6
+            },
+            "matchup": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            }
+          },
+          "pass_at_1": 0.1111111111111111,
+          "single_round": {
+            "solved": 0,
+            "tasks": 12
+          },
+          "tasks_solved": 2,
+          "tasks_total": 18,
+          "three_round": {
+            "solved": 2,
+            "tasks": 6
+          }
+        },
+        "pretrain_seen": {
+          "by_family": {
+            "counter": {
+              "solved": 3,
+              "tasks": 3,
+              "tests_passed": 3,
+              "tests_total": 3
+            },
+            "match": {
+              "solved": 4,
+              "tasks": 12,
+              "tests_passed": 4,
+              "tests_total": 12
+            },
+            "matchup": {
+              "solved": 5,
+              "tasks": 6,
+              "tests_passed": 5,
+              "tests_total": 6
+            }
+          },
+          "pass_at_1": 0.5714285714285714,
+          "single_round": {
+            "solved": 8,
+            "tasks": 9
+          },
+          "tasks_solved": 12,
+          "tasks_total": 21,
+          "three_round": {
+            "solved": 4,
+            "tasks": 12
+          }
+        },
+        "rl_confirm": {
+          "by_family": {
+            "counter": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            },
+            "match": {
+              "solved": 2,
+              "tasks": 6,
+              "tests_passed": 2,
+              "tests_total": 6
+            },
+            "matchup": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            }
+          },
+          "pass_at_1": 0.1111111111111111,
+          "single_round": {
+            "solved": 0,
+            "tasks": 12
+          },
+          "tasks_solved": 2,
+          "tasks_total": 18,
+          "three_round": {
+            "solved": 2,
+            "tasks": 6
+          }
+        },
+        "rl_seen": {
+          "by_family": {
+            "counter": {
+              "solved": 3,
+              "tasks": 3,
+              "tests_passed": 3,
+              "tests_total": 3
+            },
+            "match": {
+              "solved": 4,
+              "tasks": 12,
+              "tests_passed": 4,
+              "tests_total": 12
+            },
+            "matchup": {
+              "solved": 5,
+              "tasks": 6,
+              "tests_passed": 5,
+              "tests_total": 6
+            }
+          },
+          "pass_at_1": 0.5714285714285714,
+          "single_round": {
+            "solved": 8,
+            "tasks": 9
+          },
+          "tasks_solved": 12,
+          "tasks_total": 21,
+          "three_round": {
+            "solved": 4,
+            "tasks": 12
+          }
+        },
+        "zero_confirm": {
+          "by_family": {
+            "counter": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            },
+            "match": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            },
+            "matchup": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            }
+          },
+          "pass_at_1": 0.0,
+          "single_round": {
+            "solved": 0,
+            "tasks": 12
+          },
+          "tasks_solved": 0,
+          "tasks_total": 18,
+          "three_round": {
+            "solved": 0,
+            "tasks": 6
+          }
+        },
+        "zero_seen": {
+          "by_family": {
+            "counter": {
+              "solved": 0,
+              "tasks": 3,
+              "tests_passed": 0,
+              "tests_total": 3
+            },
+            "match": {
+              "solved": 0,
+              "tasks": 12,
+              "tests_passed": 0,
+              "tests_total": 12
+            },
+            "matchup": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            }
+          },
+          "pass_at_1": 0.0,
+          "single_round": {
+            "solved": 0,
+            "tasks": 9
+          },
+          "tasks_solved": 0,
+          "tasks_total": 21,
+          "three_round": {
+            "solved": 0,
+            "tasks": 12
+          }
+        }
+      },
+      "examples": {
+        "pretrain": [
+          {
+            "completion": " Player 1\n",
+            "family": "matchup",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "RPS matchup: scissors versus rock.\nResult:",
+            "task_id": "confirm-rps-matchup-000"
+          },
+          {
+            "completion": " Player 1\n",
+            "family": "matchup",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "RPS matchup: rock versus paper.\nResult:",
+            "task_id": "confirm-rps-matchup-001"
+          },
+          {
+            "completion": " 1\n",
+            "family": "counter",
+            "ground_truth": "paper",
+            "passed": false,
+            "prompt": "What is the RPS counter-move to rock?\nReply:",
+            "task_id": "confirm-rps-counter-000"
+          },
+          {
+            "completion": " 1\n",
+            "family": "counter",
+            "ground_truth": "scissors",
+            "passed": false,
+            "prompt": "What is the RPS counter-move to paper?\nReply:",
+            "task_id": "confirm-rps-counter-001"
+          },
+          {
+            "completion": " Player 1\n",
+            "family": "match",
+            "ground_truth": "Player 1",
+            "passed": true,
+            "prompt": "Score this RPS match: rock/scissors | rock/rock | rock/scissors\nFinal winner:",
+            "task_id": "confirm-rps-match-000"
+          },
+          {
+            "completion": " Player 1\n",
+            "family": "match",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "Score this RPS match: paper/scissors | rock/rock | paper/scissors\nFinal winner:",
+            "task_id": "confirm-rps-match-001"
+          }
+        ],
+        "rl": [
+          {
+            "completion": " Player 1\n",
+            "family": "matchup",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "RPS matchup: scissors versus rock.\nResult:",
+            "task_id": "confirm-rps-matchup-000"
+          },
+          {
+            "completion": " 1\n",
+            "family": "matchup",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "RPS matchup: rock versus paper.\nResult:",
+            "task_id": "confirm-rps-matchup-001"
+          },
+          {
+            "completion": " 1\n",
+            "family": "counter",
+            "ground_truth": "paper",
+            "passed": false,
+            "prompt": "What is the RPS counter-move to rock?\nReply:",
+            "task_id": "confirm-rps-counter-000"
+          },
+          {
+            "completion": " 1\n",
+            "family": "counter",
+            "ground_truth": "scissors",
+            "passed": false,
+            "prompt": "What is the RPS counter-move to paper?\nReply:",
+            "task_id": "confirm-rps-counter-001"
+          },
+          {
+            "completion": " Player 1\n",
+            "family": "match",
+            "ground_truth": "Player 1",
+            "passed": true,
+            "prompt": "Score this RPS match: rock/scissors | rock/rock | rock/scissors\nFinal winner:",
+            "task_id": "confirm-rps-match-000"
+          },
+          {
+            "completion": " Player 1\n",
+            "family": "match",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "Score this RPS match: paper/scissors | rock/rock | paper/scissors\nFinal winner:",
+            "task_id": "confirm-rps-match-001"
+          }
+        ],
+        "zero": [
+          {
+            "completion": "::::::::::::::::::::::::",
+            "family": "matchup",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "RPS matchup: scissors versus rock.\nResult:",
+            "task_id": "confirm-rps-matchup-000"
+          },
+          {
+            "completion": "::::::::::::::::::::::::",
+            "family": "matchup",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "RPS matchup: rock versus paper.\nResult:",
+            "task_id": "confirm-rps-matchup-001"
+          },
+          {
+            "completion": "::::::::::::::::::::::::",
+            "family": "counter",
+            "ground_truth": "paper",
+            "passed": false,
+            "prompt": "What is the RPS counter-move to rock?\nReply:",
+            "task_id": "confirm-rps-counter-000"
+          },
+          {
+            "completion": "::::::::::::::::::::::::",
+            "family": "counter",
+            "ground_truth": "scissors",
+            "passed": false,
+            "prompt": "What is the RPS counter-move to paper?\nReply:",
+            "task_id": "confirm-rps-counter-001"
+          },
+          {
+            "completion": "::::::::::::::::::::::::",
+            "family": "match",
+            "ground_truth": "Player 1",
+            "passed": false,
+            "prompt": "Score this RPS match: rock/scissors | rock/rock | rock/scissors\nFinal winner:",
+            "task_id": "confirm-rps-match-000"
+          },
+          {
+            "completion": "::::::::::::::::::::::::",
+            "family": "match",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "Score this RPS match: paper/scissors | rock/rock | paper/scissors\nFinal winner:",
+            "task_id": "confirm-rps-match-001"
+          }
+        ]
+      },
+      "pretrain": {
+        "elapsed_seconds": 514.509,
+        "final_loss": 0.12619297206401825,
+        "initial_loss": 5.536532878875732,
+        "parameter_counts": {
+          "active_per_token_estimate": 9805344,
+          "total": 25730592
+        },
+        "tokens_seen": 301931
+      },
+      "rl": {
+        "effective_updates": 5,
+        "elapsed_seconds": 25.581,
+        "exact_rollouts": 142,
+        "group_size": 8,
+        "groups": 24,
+        "mean_reward": 0.8046875,
+        "rollouts": 192
+      }
+    },
+    "rpsls": {
+      "evals": {
+        "pretrain_confirm": {
+          "by_family": {
+            "counter": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            },
+            "match": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            },
+            "matchup": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            }
+          },
+          "pass_at_1": 0.0,
+          "single_round": {
+            "solved": 0,
+            "tasks": 12
+          },
+          "tasks_solved": 0,
+          "tasks_total": 18,
+          "three_round": {
+            "solved": 0,
+            "tasks": 6
+          }
+        },
+        "pretrain_seen": {
+          "by_family": {
+            "counter": {
+              "solved": 3,
+              "tasks": 5,
+              "tests_passed": 3,
+              "tests_total": 5
+            },
+            "match": {
+              "solved": 4,
+              "tasks": 12,
+              "tests_passed": 4,
+              "tests_total": 12
+            },
+            "matchup": {
+              "solved": 10,
+              "tasks": 14,
+              "tests_passed": 10,
+              "tests_total": 14
+            }
+          },
+          "pass_at_1": 0.5483870967741935,
+          "single_round": {
+            "solved": 13,
+            "tasks": 19
+          },
+          "tasks_solved": 17,
+          "tasks_total": 31,
+          "three_round": {
+            "solved": 4,
+            "tasks": 12
+          }
+        },
+        "rl_confirm": {
+          "by_family": {
+            "counter": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            },
+            "match": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            },
+            "matchup": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            }
+          },
+          "pass_at_1": 0.0,
+          "single_round": {
+            "solved": 0,
+            "tasks": 12
+          },
+          "tasks_solved": 0,
+          "tasks_total": 18,
+          "three_round": {
+            "solved": 0,
+            "tasks": 6
+          }
+        },
+        "rl_seen": {
+          "by_family": {
+            "counter": {
+              "solved": 3,
+              "tasks": 5,
+              "tests_passed": 3,
+              "tests_total": 5
+            },
+            "match": {
+              "solved": 3,
+              "tasks": 12,
+              "tests_passed": 3,
+              "tests_total": 12
+            },
+            "matchup": {
+              "solved": 10,
+              "tasks": 14,
+              "tests_passed": 10,
+              "tests_total": 14
+            }
+          },
+          "pass_at_1": 0.5161290322580645,
+          "single_round": {
+            "solved": 13,
+            "tasks": 19
+          },
+          "tasks_solved": 16,
+          "tasks_total": 31,
+          "three_round": {
+            "solved": 3,
+            "tasks": 12
+          }
+        },
+        "zero_confirm": {
+          "by_family": {
+            "counter": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            },
+            "match": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            },
+            "matchup": {
+              "solved": 0,
+              "tasks": 6,
+              "tests_passed": 0,
+              "tests_total": 6
+            }
+          },
+          "pass_at_1": 0.0,
+          "single_round": {
+            "solved": 0,
+            "tasks": 12
+          },
+          "tasks_solved": 0,
+          "tasks_total": 18,
+          "three_round": {
+            "solved": 0,
+            "tasks": 6
+          }
+        },
+        "zero_seen": {
+          "by_family": {
+            "counter": {
+              "solved": 0,
+              "tasks": 5,
+              "tests_passed": 0,
+              "tests_total": 5
+            },
+            "match": {
+              "solved": 0,
+              "tasks": 12,
+              "tests_passed": 0,
+              "tests_total": 12
+            },
+            "matchup": {
+              "solved": 0,
+              "tasks": 14,
+              "tests_passed": 0,
+              "tests_total": 14
+            }
+          },
+          "pass_at_1": 0.0,
+          "single_round": {
+            "solved": 0,
+            "tasks": 19
+          },
+          "tasks_solved": 0,
+          "tasks_total": 31,
+          "three_round": {
+            "solved": 0,
+            "tasks": 12
+          }
+        }
+      },
+      "examples": {
+        "pretrain": [
+          {
+            "completion": " Player 1\n",
+            "family": "matchup",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "RPSLS matchup: scissors versus rock.\nResult:",
+            "task_id": "confirm-rpsls-matchup-000"
+          },
+          {
+            "completion": " Player 1\n",
+            "family": "matchup",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "RPSLS matchup: lizard versus rock.\nResult:",
+            "task_id": "confirm-rpsls-matchup-001"
+          },
+          {
+            "completion": "  1\n",
+            "family": "counter",
+            "ground_truth": "paper spock",
+            "passed": false,
+            "prompt": "Which two RPSLS moves beat rock? Alphabetical, separated by a space.\nReply:",
+            "task_id": "confirm-rpsls-counter-000"
+          },
+          {
+            "completion": "  1\n",
+            "family": "counter",
+            "ground_truth": "lizard scissors",
+            "passed": false,
+            "prompt": "Which two RPSLS moves beat paper? Alphabetical, separated by a space.\nReply:",
+            "task_id": "confirm-rpsls-counter-001"
+          },
+          {
+            "completion": " 1\n",
+            "family": "match",
+            "ground_truth": "Player 1",
+            "passed": false,
+            "prompt": "Score this RPSLS match: rock/scissors | spock/rock | spock/paper\nFinal winner:",
+            "task_id": "confirm-rpsls-match-000"
+          },
+          {
+            "completion": " 2\n",
+            "family": "match",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "Score this RPSLS match: paper/lizard | scissors/scissors | paper/scissors\nFinal winner:",
+            "task_id": "confirm-rpsls-match-001"
+          }
+        ],
+        "rl": [
+          {
+            "completion": " Player 1\n",
+            "family": "matchup",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "RPSLS matchup: scissors versus rock.\nResult:",
+            "task_id": "confirm-rpsls-matchup-000"
+          },
+          {
+            "completion": " Player 1\n",
+            "family": "matchup",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "RPSLS matchup: lizard versus rock.\nResult:",
+            "task_id": "confirm-rpsls-matchup-001"
+          },
+          {
+            "completion": " 1\n",
+            "family": "counter",
+            "ground_truth": "paper spock",
+            "passed": false,
+            "prompt": "Which two RPSLS moves beat rock? Alphabetical, separated by a space.\nReply:",
+            "task_id": "confirm-rpsls-counter-000"
+          },
+          {
+            "completion": "  1\n",
+            "family": "counter",
+            "ground_truth": "lizard scissors",
+            "passed": false,
+            "prompt": "Which two RPSLS moves beat paper? Alphabetical, separated by a space.\nReply:",
+            "task_id": "confirm-rpsls-counter-001"
+          },
+          {
+            "completion": " 1\n",
+            "family": "match",
+            "ground_truth": "Player 1",
+            "passed": false,
+            "prompt": "Score this RPSLS match: rock/scissors | spock/rock | spock/paper\nFinal winner:",
+            "task_id": "confirm-rpsls-match-000"
+          },
+          {
+            "completion": " 1\n",
+            "family": "match",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "Score this RPSLS match: paper/lizard | scissors/scissors | paper/scissors\nFinal winner:",
+            "task_id": "confirm-rpsls-match-001"
+          }
+        ],
+        "zero": [
+          {
+            "completion": "::::::::::::::::::::::::",
+            "family": "matchup",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "RPSLS matchup: scissors versus rock.\nResult:",
+            "task_id": "confirm-rpsls-matchup-000"
+          },
+          {
+            "completion": "::::::::::::::::::::::::",
+            "family": "matchup",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "RPSLS matchup: lizard versus rock.\nResult:",
+            "task_id": "confirm-rpsls-matchup-001"
+          },
+          {
+            "completion": "::::::::::::::::::::::::",
+            "family": "counter",
+            "ground_truth": "paper spock",
+            "passed": false,
+            "prompt": "Which two RPSLS moves beat rock? Alphabetical, separated by a space.\nReply:",
+            "task_id": "confirm-rpsls-counter-000"
+          },
+          {
+            "completion": "::::::::::::::::::::::::",
+            "family": "counter",
+            "ground_truth": "lizard scissors",
+            "passed": false,
+            "prompt": "Which two RPSLS moves beat paper? Alphabetical, separated by a space.\nReply:",
+            "task_id": "confirm-rpsls-counter-001"
+          },
+          {
+            "completion": "::::::::::::::::::::::::",
+            "family": "match",
+            "ground_truth": "Player 1",
+            "passed": false,
+            "prompt": "Score this RPSLS match: rock/scissors | spock/rock | spock/paper\nFinal winner:",
+            "task_id": "confirm-rpsls-match-000"
+          },
+          {
+            "completion": "::::::::::::::::::::::::",
+            "family": "match",
+            "ground_truth": "Player 2",
+            "passed": false,
+            "prompt": "Score this RPSLS match: paper/lizard | scissors/scissors | paper/scissors\nFinal winner:",
+            "task_id": "confirm-rpsls-match-001"
+          }
+        ]
+      },
+      "pretrain": {
+        "elapsed_seconds": 560.425,
+        "final_loss": 0.1511864811182022,
+        "initial_loss": 5.518434524536133,
+        "parameter_counts": {
+          "active_per_token_estimate": 9805344,
+          "total": 25730592
+        },
+        "tokens_seen": 346253
+      },
+      "rl": {
+        "effective_updates": 12,
+        "elapsed_seconds": 37.532,
+        "exact_rollouts": 131,
+        "group_size": 8,
+        "groups": 24,
+        "mean_reward": 0.7468750000000001,
+        "rollouts": 192
+      }
+    }
+  },
+  "elapsed_seconds": 1332.957,
+  "seed": 42,
+  "steps": 150
+}

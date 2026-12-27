@@ -1,0 +1,5 @@
+{
+  "source_checkpoint": "artifacts/experiments/rps-rpsls-cpu/rpsls/pretrain/checkpoint-0150",
+  "source_sha256": "c659adb03ef9c6875a784e96b9e08dc6565f277e76a34baa6bca45d1ab8848b9",
+  "stage": "pre_rl"
+}
