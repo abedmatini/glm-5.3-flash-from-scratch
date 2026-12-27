@@ -298,8 +298,10 @@ Every task, prompt, completion, unit-test count, seed, checkpoint hash, timing, 
 - [`slides/serve_slides.py`](slides/serve_slides.py): local slide and feedback server.
 - [`YOUTUBE.md`](YOUTUBE.md): title options and generated thumbnail candidates.
 - [`REPORT.md`](REPORT.md): complete method, analysis, negative pilots, and limitations.
+- [`RPS_EXPERIMENT.md`](RPS_EXPERIMENT.md): RPS vs RPSLS ideas, presentation notes, and the matched CPU comparison.
 - [`TUTORIAL.md`](TUTORIAL.md): the beginner course/video lesson.
 - [`EXAMPLES.md`](EXAMPLES.md): exact before-and-after generations.
+- [`scripts/run_checkpoint.py`](scripts/run_checkpoint.py): load a saved checkpoint on CPU or MPS and run local prompts.
 
 ## Sources
 

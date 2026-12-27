@@ -1,0 +1,426 @@
+{
+  "by_family": {
+    "counter": {
+      "solved": 0,
+      "tasks": 6,
+      "tests_passed": 0,
+      "tests_total": 6
+    },
+    "match": {
+      "solved": 0,
+      "tasks": 6,
+      "tests_passed": 0,
+      "tests_total": 6
+    },
+    "matchup": {
+      "solved": 0,
+      "tasks": 6,
+      "tests_passed": 0,
+      "tests_total": 6
+    }
+  },
+  "checkpoint": "artifacts/experiments/rps-rpsls-cpu/rpsls/pretrain/checkpoint-0000",
+  "checkpoint_sha256": "ec39968b24566e63b7b95b17851e9c819c1b4e8609451aac70748e3dc2e6c1f9",
+  "domain": "rpsls",
+  "elapsed_seconds": 17.6,
+  "episodes": [
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 2"
+      ],
+      "family": "matchup",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "RPSLS matchup: scissors versus rock.\nResult:",
+      "reference_completion": " Player 2\n",
+      "task_id": "confirm-rpsls-matchup-000"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 2"
+      ],
+      "family": "matchup",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "RPSLS matchup: lizard versus rock.\nResult:",
+      "reference_completion": " Player 2\n",
+      "task_id": "confirm-rpsls-matchup-001"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 2"
+      ],
+      "family": "matchup",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "RPSLS matchup: rock versus paper.\nResult:",
+      "reference_completion": " Player 2\n",
+      "task_id": "confirm-rpsls-matchup-002"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 2"
+      ],
+      "family": "matchup",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "RPSLS matchup: spock versus paper.\nResult:",
+      "reference_completion": " Player 2\n",
+      "task_id": "confirm-rpsls-matchup-003"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 2"
+      ],
+      "family": "matchup",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "RPSLS matchup: paper versus scissors.\nResult:",
+      "reference_completion": " Player 2\n",
+      "task_id": "confirm-rpsls-matchup-004"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 2"
+      ],
+      "family": "matchup",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "RPSLS matchup: lizard versus scissors.\nResult:",
+      "reference_completion": " Player 2\n",
+      "task_id": "confirm-rpsls-matchup-005"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "paper spock"
+      ],
+      "family": "counter",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "Which two RPSLS moves beat rock? Alphabetical, separated by a space.\nReply:",
+      "reference_completion": " paper spock\n",
+      "task_id": "confirm-rpsls-counter-000"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "lizard scissors"
+      ],
+      "family": "counter",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "Which two RPSLS moves beat paper? Alphabetical, separated by a space.\nReply:",
+      "reference_completion": " lizard scissors\n",
+      "task_id": "confirm-rpsls-counter-001"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "rock spock"
+      ],
+      "family": "counter",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "Which two RPSLS moves beat scissors? Alphabetical, separated by a space.\nReply:",
+      "reference_completion": " rock spock\n",
+      "task_id": "confirm-rpsls-counter-002"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "rock scissors"
+      ],
+      "family": "counter",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "Which two RPSLS moves beat lizard? Alphabetical, separated by a space.\nReply:",
+      "reference_completion": " rock scissors\n",
+      "task_id": "confirm-rpsls-counter-003"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "lizard paper"
+      ],
+      "family": "counter",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "Which two RPSLS moves beat spock? Alphabetical, separated by a space.\nReply:",
+      "reference_completion": " lizard paper\n",
+      "task_id": "confirm-rpsls-counter-004"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "paper spock"
+      ],
+      "family": "counter",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "Which two RPSLS moves beat rock? Alphabetical, separated by a space.\nReply:",
+      "reference_completion": " paper spock\n",
+      "task_id": "confirm-rpsls-counter-005"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 1"
+      ],
+      "family": "match",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "Score this RPSLS match: rock/scissors | spock/rock | spock/paper\nFinal winner:",
+      "reference_completion": " Player 1\n",
+      "task_id": "confirm-rpsls-match-000"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 2"
+      ],
+      "family": "match",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "Score this RPSLS match: paper/lizard | scissors/scissors | paper/scissors\nFinal winner:",
+      "reference_completion": " Player 2\n",
+      "task_id": "confirm-rpsls-match-001"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Draw"
+      ],
+      "family": "match",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "Score this RPSLS match: paper/paper | lizard/scissors | paper/spock\nFinal winner:",
+      "reference_completion": " Draw\n",
+      "task_id": "confirm-rpsls-match-002"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 1"
+      ],
+      "family": "match",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "Score this RPSLS match: paper/spock | paper/scissors | scissors/paper\nFinal winner:",
+      "reference_completion": " Player 1\n",
+      "task_id": "confirm-rpsls-match-003"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Player 2"
+      ],
+      "family": "match",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "Score this RPSLS match: rock/paper | lizard/rock | spock/spock\nFinal winner:",
+      "reference_completion": " Player 2\n",
+      "task_id": "confirm-rpsls-match-004"
+    },
+    {
+      "domain": "rpsls",
+      "evaluation": {
+        "message": "empty answer",
+        "pass_fraction": 0.0,
+        "passed": false,
+        "status": "invalid",
+        "tests_passed": 0,
+        "tests_total": 1
+      },
+      "expected_answers": [
+        "Draw"
+      ],
+      "family": "match",
+      "generated_completion": "::::::::::::::::::::::::",
+      "generated_tokens": 24,
+      "hit_token_cap": true,
+      "prompt": "Score this RPSLS match: rock/lizard | paper/paper | rock/spock\nFinal winner:",
+      "reference_completion": " Draw\n",
+      "task_id": "confirm-rpsls-match-005"
+    }
+  ],
+  "inference": {
+    "families": "all",
+    "greedy": true,
+    "max_new_tokens": 24,
+    "seed": 2026
+  },
+  "peak_vram_gib": null,
+  "schema_version": "1.0",
+  "split": "confirm",
+  "status": "complete",
+  "summary": {
+    "pass_at_1": 0.0,
+    "tasks_solved": 0,
+    "tasks_total": 18,
+    "test_accuracy": 0.0,
+    "tests_passed": 0,
+    "tests_total": 18,
+    "token_cap_hits": 18,
+    "valid_programs": 0
+  }
+}

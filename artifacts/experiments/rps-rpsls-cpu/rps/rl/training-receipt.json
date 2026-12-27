@@ -1,0 +1,5596 @@
+{
+  "algorithm": "RLOO",
+  "checkpoints": [
+    {
+      "group": 0,
+      "path": "artifacts/experiments/rps-rpsls-cpu/rps/rl/checkpoint-0000",
+      "weights_sha256": "884c73109ba1bb17de0691f0375a3297e4a64f089ca9d0bdc01fd96a6b7e27bb"
+    },
+    {
+      "group": 24,
+      "path": "artifacts/experiments/rps-rpsls-cpu/rps/rl/checkpoint-0024",
+      "weights_sha256": "b0ae5877c683b780fe5b289d9ce3f9b8a737888cc248f7583d71b57f8574e25b"
+    }
+  ],
+  "device": "cpu",
+  "domain": "rps",
+  "elapsed_seconds": 25.581,
+  "exact_bonus": 0.0,
+  "families": "all",
+  "group_size": 8,
+  "groups": 24,
+  "groups_detail": [
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 8,
+      "family": "counter",
+      "gradient_norm": null,
+      "group": 1,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        }
+      ],
+      "seconds": 0.605,
+      "task_id": "rl-rps-counter-003",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 8,
+      "family": "counter",
+      "gradient_norm": null,
+      "group": 2,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " scissors\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            119,
+            103,
+            109,
+            119,
+            119,
+            115,
+            118,
+            119,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " scissors\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            119,
+            103,
+            109,
+            119,
+            119,
+            115,
+            118,
+            119,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " scissors\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            119,
+            103,
+            109,
+            119,
+            119,
+            115,
+            118,
+            119,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " scissors\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            119,
+            103,
+            109,
+            119,
+            119,
+            115,
+            118,
+            119,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " scissors\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            119,
+            103,
+            109,
+            119,
+            119,
+            115,
+            118,
+            119,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " scissors\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            119,
+            103,
+            109,
+            119,
+            119,
+            115,
+            118,
+            119,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " scissors\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            119,
+            103,
+            109,
+            119,
+            119,
+            115,
+            118,
+            119,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " scissors\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            119,
+            103,
+            109,
+            119,
+            119,
+            115,
+            118,
+            119,
+            14
+          ],
+          "tokens": 10
+        }
+      ],
+      "seconds": 0.843,
+      "task_id": "rl-rps-counter-001",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 8,
+      "family": "matchup",
+      "gradient_norm": null,
+      "group": 3,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        }
+      ],
+      "seconds": 0.901,
+      "task_id": "rl-rps-matchup-002",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.2142857142857143,
+        0.2142857142857143,
+        0.2142857142857143,
+        -0.6428571428571429,
+        0.2142857142857143,
+        0.2142857142857143,
+        0.2142857142857143,
+        -0.6428571428571429
+      ],
+      "exact_rollouts": 6,
+      "family": "match",
+      "gradient_norm": 0.5839903950691223,
+      "group": 4,
+      "policy_loss": -0.008183643221855164,
+      "reward_spread": 0.75,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        0.25,
+        1.0,
+        1.0,
+        1.0,
+        0.25
+      ],
+      "samples": [
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 2\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            54,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 2\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            54,
+            14
+          ],
+          "tokens": 10
+        }
+      ],
+      "seconds": 2.581,
+      "task_id": "rl-rps-match-000",
+      "token_cap_hits": 0,
+      "updated": true,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 0,
+      "family": "match",
+      "gradient_norm": null,
+      "group": 5,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "samples": [
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        }
+      ],
+      "seconds": 1.412,
+      "task_id": "rl-rps-match-001",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 8,
+      "family": "counter",
+      "gradient_norm": null,
+      "group": 6,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " rock\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            118,
+            115,
+            103,
+            111,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " rock\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            118,
+            115,
+            103,
+            111,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " rock\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            118,
+            115,
+            103,
+            111,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " rock\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            118,
+            115,
+            103,
+            111,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " rock\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            118,
+            115,
+            103,
+            111,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " rock\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            118,
+            115,
+            103,
+            111,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " rock\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            118,
+            115,
+            103,
+            111,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " rock\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            118,
+            115,
+            103,
+            111,
+            14
+          ],
+          "tokens": 6
+        }
+      ],
+      "seconds": 0.435,
+      "task_id": "rl-rps-counter-002",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.1071428571428571,
+        0.1071428571428571,
+        0.1071428571428571,
+        0.1071428571428571,
+        0.1071428571428571,
+        -0.75,
+        0.1071428571428571,
+        0.1071428571428571
+      ],
+      "exact_rollouts": 7,
+      "family": "match",
+      "gradient_norm": 0.3054046630859375,
+      "group": 7,
+      "policy_loss": -0.011875815689563751,
+      "reward_spread": 0.75,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.25,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 2\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            54,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        }
+      ],
+      "seconds": 1.785,
+      "task_id": "rl-rps-match-003",
+      "token_cap_hits": 0,
+      "updated": true,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.1071428571428571,
+        0.1071428571428571,
+        0.1071428571428571,
+        0.1071428571428571,
+        0.1071428571428571,
+        -0.75,
+        0.1071428571428571,
+        0.1071428571428571
+      ],
+      "exact_rollouts": 7,
+      "family": "matchup",
+      "gradient_norm": 0.7183138728141785,
+      "group": 8,
+      "policy_loss": -0.006604437716305256,
+      "reward_spread": 0.75,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.25,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        }
+      ],
+      "seconds": 1.288,
+      "task_id": "rl-rps-matchup-003",
+      "token_cap_hits": 0,
+      "updated": true,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 8,
+      "family": "counter",
+      "gradient_norm": null,
+      "group": 9,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        }
+      ],
+      "seconds": 0.488,
+      "task_id": "rl-rps-counter-000",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 8,
+      "family": "matchup",
+      "gradient_norm": null,
+      "group": 10,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        }
+      ],
+      "seconds": 0.797,
+      "task_id": "rl-rps-matchup-000",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        -0.10714285714285715,
+        -0.10714285714285715,
+        -0.10714285714285715,
+        -0.10714285714285715,
+        -0.10714285714285715,
+        0.75,
+        -0.10714285714285715,
+        -0.10714285714285715
+      ],
+      "exact_rollouts": 1,
+      "family": "matchup",
+      "gradient_norm": 0.6015226244926453,
+      "group": 11,
+      "policy_loss": 0.008639982901513577,
+      "reward_spread": 0.75,
+      "rewards": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        1.0,
+        0.25,
+        0.25
+      ],
+      "samples": [
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        }
+      ],
+      "seconds": 1.357,
+      "task_id": "rl-rps-matchup-001",
+      "token_cap_hits": 0,
+      "updated": true,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 0,
+      "family": "match",
+      "gradient_norm": null,
+      "group": 12,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "samples": [
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        }
+      ],
+      "seconds": 1.456,
+      "task_id": "rl-rps-match-002",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 8,
+      "family": "matchup",
+      "gradient_norm": null,
+      "group": 13,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        }
+      ],
+      "seconds": 0.602,
+      "task_id": "rl-rps-matchup-003",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 8,
+      "family": "match",
+      "gradient_norm": null,
+      "group": 14,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        }
+      ],
+      "seconds": 1.359,
+      "task_id": "rl-rps-match-003",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 8,
+      "family": "match",
+      "gradient_norm": null,
+      "group": 15,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        }
+      ],
+      "seconds": 1.431,
+      "task_id": "rl-rps-match-000",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 8,
+      "family": "matchup",
+      "gradient_norm": null,
+      "group": 16,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        }
+      ],
+      "seconds": 0.811,
+      "task_id": "rl-rps-matchup-002",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 0,
+      "family": "match",
+      "gradient_norm": null,
+      "group": 17,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "samples": [
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        }
+      ],
+      "seconds": 1.433,
+      "task_id": "rl-rps-match-001",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 8,
+      "family": "counter",
+      "gradient_norm": null,
+      "group": 18,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " scissors\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            119,
+            103,
+            109,
+            119,
+            119,
+            115,
+            118,
+            119,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " scissors\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            119,
+            103,
+            109,
+            119,
+            119,
+            115,
+            118,
+            119,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " scissors\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            119,
+            103,
+            109,
+            119,
+            119,
+            115,
+            118,
+            119,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " scissors\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            119,
+            103,
+            109,
+            119,
+            119,
+            115,
+            118,
+            119,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " scissors\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            119,
+            103,
+            109,
+            119,
+            119,
+            115,
+            118,
+            119,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " scissors\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            119,
+            103,
+            109,
+            119,
+            119,
+            115,
+            118,
+            119,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " scissors\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            119,
+            103,
+            109,
+            119,
+            119,
+            115,
+            118,
+            119,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " scissors\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            119,
+            103,
+            109,
+            119,
+            119,
+            115,
+            118,
+            119,
+            14
+          ],
+          "tokens": 10
+        }
+      ],
+      "seconds": 0.741,
+      "task_id": "rl-rps-counter-001",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 8,
+      "family": "counter",
+      "gradient_norm": null,
+      "group": 19,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " rock\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            118,
+            115,
+            103,
+            111,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " rock\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            118,
+            115,
+            103,
+            111,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " rock\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            118,
+            115,
+            103,
+            111,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " rock\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            118,
+            115,
+            103,
+            111,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " rock\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            118,
+            115,
+            103,
+            111,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " rock\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            118,
+            115,
+            103,
+            111,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " rock\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            118,
+            115,
+            103,
+            111,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " rock\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            118,
+            115,
+            103,
+            111,
+            14
+          ],
+          "tokens": 6
+        }
+      ],
+      "seconds": 0.454,
+      "task_id": "rl-rps-counter-002",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 8,
+      "family": "counter",
+      "gradient_norm": null,
+      "group": 20,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        }
+      ],
+      "seconds": 0.492,
+      "task_id": "rl-rps-counter-003",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 8,
+      "family": "counter",
+      "gradient_norm": null,
+      "group": 21,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        },
+        {
+          "completion": " paper\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            116,
+            101,
+            116,
+            105,
+            118,
+            14
+          ],
+          "tokens": 7
+        }
+      ],
+      "seconds": 0.49,
+      "task_id": "rl-rps-counter-000",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        -0.10714285714285715,
+        -0.10714285714285715,
+        0.75,
+        -0.10714285714285715,
+        -0.10714285714285715,
+        -0.10714285714285715,
+        -0.10714285714285715,
+        -0.10714285714285715
+      ],
+      "exact_rollouts": 1,
+      "family": "matchup",
+      "gradient_norm": 0.6006386876106262,
+      "group": 22,
+      "policy_loss": 0.008665970526635647,
+      "reward_spread": 0.75,
+      "rewards": [
+        0.25,
+        0.25,
+        1.0,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "samples": [
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        },
+        {
+          "completion": " Draw\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            72,
+            118,
+            101,
+            123,
+            14
+          ],
+          "tokens": 6
+        }
+      ],
+      "seconds": 1.332,
+      "task_id": "rl-rps-matchup-001",
+      "token_cap_hits": 0,
+      "updated": true,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 0,
+      "family": "match",
+      "gradient_norm": null,
+      "group": 23,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "samples": [
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 2\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            54,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 0.0,
+            "passed": false,
+            "status": "failed",
+            "tests_passed": 0,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 0.25,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        }
+      ],
+      "seconds": 1.429,
+      "task_id": "rl-rps-match-002",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    },
+    {
+      "advantages": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "exact_rollouts": 8,
+      "family": "matchup",
+      "gradient_norm": null,
+      "group": 24,
+      "policy_loss": null,
+      "reward_spread": 0.0,
+      "rewards": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "samples": [
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        },
+        {
+          "completion": " Player 1\n",
+          "evaluation": {
+            "message": "",
+            "pass_fraction": 1.0,
+            "passed": true,
+            "status": "passed",
+            "tests_passed": 1,
+            "tests_total": 1
+          },
+          "hit_token_cap": false,
+          "reward": 1.0,
+          "token_ids": [
+            36,
+            84,
+            112,
+            101,
+            125,
+            105,
+            118,
+            36,
+            53,
+            14
+          ],
+          "tokens": 10
+        }
+      ],
+      "seconds": 0.801,
+      "task_id": "rl-rps-matchup-000",
+      "token_cap_hits": 0,
+      "updated": false,
+      "valid_rollouts": 8
+    }
+  ],
+  "initial_checkpoint": "artifacts/experiments/rps-rpsls-cpu/rps/pretrain/checkpoint-0150",
+  "initial_checkpoint_sha256": "884c73109ba1bb17de0691f0375a3297e4a64f089ca9d0bdc01fd96a6b7e27bb",
+  "invalid_penalty": -0.1,
+  "learning_rate": 5e-05,
+  "max_new_tokens": 24,
+  "peak_vram_gib": null,
+  "reward_mode": "shaped",
+  "schedule_sha256": "201931c65732e838e12d9af2d180cccd27ef378c3dcd4fe1246c5c399e6b4546",
+  "schema_version": "1.0",
+  "seed": 42,
+  "stage": "executable_reward_rl",
+  "status": "complete",
+  "tasks_per_family": 4,
+  "temperature": 0.35,
+  "train_scope": "last-block-head",
+  "trainable_parameters": 2190152
+}
